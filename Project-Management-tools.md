@@ -4,4 +4,5 @@ ashjdioashdo
 ## Trello 
 ## Jira
 ## Redmine 
-## Notion 
+## [Notion](https://github.com/SilverSky9/DevToolNo1/wiki/Notion)
+
