@@ -1,6 +1,6 @@
-* GitHub project
-* Asana (Faro)
-* Trello 
-* Jira
-* Redmine 
-* Notion 
+## GitHub project
+## Asana (Faro)
+## Trello 
+## Jira
+## Redmine 
+## Notion 
