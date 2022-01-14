@@ -1,6 +1,6 @@
 ## GitHub project
 ## Asana
-ashjdioashdo
+เป็น app ที่ไว้ใช้จัดการการทำงาน
 ## Trello 
 ## Jira
 ## Redmine 
