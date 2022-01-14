@@ -1,5 +1,5 @@
 ## GitHub project
-## Asana (Faro)
+## Asana
 ## Trello 
 ## Jira
 ## Redmine 
