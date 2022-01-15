@@ -2,6 +2,11 @@
 ![](https://docs.github.com/assets/cb-110288/images/help/projects/project-board-basic-kanban-template.png)
 ## Asana
 เป็นเครื่องมือที่ไว้ใช้จัดการการทำงาน วางแผน ติดตามงาน โดยการที่ทำเรื่องเล็กขยายภาพให้ใหญ่ขึ้นเพื่อให้คนในทีมรู้ว่าตัวเองต้องทำอะไรบ้างและตอนไหน
+
+### List
+
+![](https://luna1.co/da3a75.png)
+
 - ข้อดี
   - สามารถดู Task ในรูปแบบ List, Board, Timeline และ Calendar
   - สามารถจัดลำดับความสำคัญของแต่ละ Task ได้
