@@ -77,6 +77,11 @@ Notion
 ### Note & Document
 ทำหน้าที่คล้ายกับ Note หรือ Google Docs สามารถทำเป็นเอกสารที่เกี่ยวข้องกับ Project และสามารถทำ Todo List หรือ Memo ช่วยเตือนความจำ ได้อีกด้วย สามารถแทรกเอกสารอื่นๆ เช่น PDF, Video, Code Block, Google drive, Inline equation และอื่นๆ โดย Notion สามารถ Tag เพื่อนร่วมงานได้ ทำให้สามารถ comment หรือ Tag เพื่อให้เป็นเครื่องหมายในเอกสารได้ และยังสามารถแชร์หรือส่งออกเป็นไฟล์เอกสารตามรูปแบบ HTML หรือ PDF ได้
 ![Note & Document](https://sitthinunt.com/wp-content/uploads/2020/01/notion_note.png)
+
+### Knowledge Base
+ทำหน้าที่คล้าย GitHub wiki โดย Notion สามารถสร้าง Page ขึ้นมาได้ โดย Page ก็คือ 1 Document หรือ 1 เอกสาร สามารถนำมาจัดเรียงให้เป็นสารบัญ เพื่อให้ง่ายในการอ้างอิงหรือการสืบค้น ทั้งนี้ยังสามารถลิงค์ไปยัง Page ที่เราต้องการได้เลยจากการสร้างลิงค์เชื่อมโยงเอาไว้
+![Knowledge Base](https://sitthinunt.com/wp-content/uploads/2020/01/notion_kb.png)
+
 ### Task &  Project
 ทำหน้าที่คล้ายกับ Trello , Asana, Jira เป็นเครื่องมือที่ช่วยในการจัดการ Project ได้ง่าย โดยผู้ใช้สามารถสลับรูปแบบการแสดงผลได้ตามที่ต้องการ เพื่อช่วยจัดการ Project ได้ดีขึ้น สามารถเลือกรูปแบบในการแสดงผลของ Task ได้ 6 รูปแบบได้แก่
 * Table
@@ -85,11 +90,12 @@ Notion
 * Calendar
 * List
 * Gallery
+![Task & Project](https://sitthinunt.com/wp-content/uploads/2020/01/notion_task.png)
 
-### Knowledge Base
-ทำหน้าที่คล้าย GitHub wiki โดย Notion สามารถสร้าง Page ขึ้นมาได้ โดย Page ก็คือ 1 Document หรือ 1 เอกสาร สามารถนำมาจัดเรียงให้เป็นสารบัญ เพื่อให้ง่ายในการอ้างอิงหรือการสืบค้น ทั้งนี้ยังสามารถลิงค์ไปยัง Page ที่เราต้องการได้เลยจากการสร้างลิงค์เชื่อมโยงเอาไว้
 ### Database
 ทำหน้าที่คล้าย Google sheet หรือ Airtable เป็นการเก็บข้อมูลในรูปแบบตาราง โดยสามารถสร้างตารางเอาไว้ใน Page เดียวกันหรือสร้างแยกเป็นอีก 1 Page โดยสามารถ Soft, Group, Filter ตารางได้ตามเงื่อนไขที่เราเขียน สามารถใส่ข้อมูลไม่ว่างเป็น Text, Number, Selection, Checkbox, Date, Person, Email 
+
+![Database](https://sitthinunt.com/wp-content/uploads/2020/01/notion_spreadsheets.png)
 
 **ข้อดี**
 * แอพเดียว All in one รวมทุกอย่างทั้ง Note, Calendar, Task Management, Wiki  เอาไว้ด้วยกัน
