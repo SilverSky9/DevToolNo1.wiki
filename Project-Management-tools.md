@@ -8,7 +8,12 @@
   - การใช้งานง่าย เข้าใจได้ไม่ยาก
 - ข้อเสีย
   - หากมีจำนวนสมาชิกในทีมงานไม่เกิน 15 คน บางฟังค์ชันจะถูกจำกัดไว้
-## Trello 
+## Trello
+Trello เป็นเครื่องมือการจัดการงาน(Project Management Tool) ที่สร้างขึ้นเพื่อส่งเสริมให้ทีมมีการระดมความคิด, การวางแผน, การจัดการ และการทำงานร่วมกันได้ในรูปแบบการทำงานร่วมกัน ที่มีประสิทธิภาพ และมีระเบียบ
+
+![](https://images.ctfassets.net/rz1oowkt5gyp/1QO6vATRbsVLw9Laka8cnB/31084f6152bdcf4984678a4eacf476c4/ch1_01.png?w=1200&fm=webp)
+Trello มีส่วนประกอบสำคัญเพียงแค่ 4 ส่วน ได้แก่
+
 ## Jira
 ## Redmine 
 ## [Notion](https://github.com/SilverSky9/DevToolNo1/wiki/Notion)
