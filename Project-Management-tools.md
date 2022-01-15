@@ -71,7 +71,7 @@ Jira มีการแบ่งงานออกเป็น Epic และ St
   * ไม่มีฟีเจอร์สำหรับการสื่อสารภายในตัวแอป, Multiple Assignees หรือ Teams สำหรับมอบหมายงานหลาย ๆ คนในหนึ่ง Task ที่จะช่วยเสริมการทำงานในด้าน Team Collaboration อีกด้วย
 
 ## Redmine 
-<img src="https://www.google.com/url?sa=i&url=http%3A%2F%2Fthaiopensource.org%2F%25E0%25B8%259A%25E0%25B8%25A3%25E0%25B8%25B4%25E0%25B8%25AB%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%2588%25E0%25B8%25B1%25E0%25B8%2594%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B9%2582%25E0%25B8%2584%25E0%25B8%25A3%25E0%25B8%2587%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%258B%25E0%25B8%25AD%25E0%25B8%259F%2F&psig=AOvVaw2szME2kvbdtBbzTrKPpjTY&ust=1642339199545000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIjorrbss_UCFQAAAAAdAAAAABAD">
+<img src="http://www.redmine.org/screenshots/issue_list.png">
 
 ### **ข้อดี**
 -	สามารถทำงานร่วมกับ คนในทีมได้ แบบ Real time ติดตามงานต่างๆได้อย่างใกล้ชิด 
