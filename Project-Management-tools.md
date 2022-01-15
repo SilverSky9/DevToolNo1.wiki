@@ -45,13 +45,13 @@ Jira เปิดตัวให้ใช้งานครั้งแรกม
 ### การแบ่งงานแบบ Epic และ Story
 Jira มีการแบ่งงานออกเป็น Epic และ Story โดยในหนึ่ง Project จะประกอบด้วยหลาย ๆ Epic แต่ละ Epic คือผลลัพท์และเป็นเหมือนธีมของ Story ซึ่งในหนึ่ง Epic จะประกอบด้วยหลาย ๆ Story แต่ละ Story จะนำไปสู่การสร้าง Task และ Subtask เพื่อดำเนินงานต่อไปเป็นส่วน ๆ ตามความเหมาะสม รวมถึง Plan, Track, Release และทำ Report ได้​
 <p align="center">
-  <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b6febd8789ff3b8d5d_HjEBYqnt3rvG9isGA-dxILcgeydbsrovurfSpWAnkP_hUSirzEU8xj2gUJAaRevjl_xPWhMoOSld7hvuXQjtG-7UDUggM-kIqZCu_7GRqdNXQQarI0SqJSZSsBK8588jeBSUjgNV%3Ds0.png" width=70% height=70%>
+  <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b6febd8789ff3b8d5d_HjEBYqnt3rvG9isGA-dxILcgeydbsrovurfSpWAnkP_hUSirzEU8xj2gUJAaRevjl_xPWhMoOSld7hvuXQjtG-7UDUggM-kIqZCu_7GRqdNXQQarI0SqJSZSsBK8588jeBSUjgNV%3Ds0.png">
 </p>
 
 ### การยก Backlog ไป Sprint ถัดไปอัตโนมัติ
 ในการใช้งานแบบ Scrum ที่ทีมสามารถใช้ฟังก์ชั่น Sprint ได้นั้น มีจุดที่น่าสนใจก็คือ เมื่อผู้ใช้งานเลือก Backlog มาใส่ Sprint และกำหนดเวลาแล้ว เมื่อหมดเวลาที่กำหนดไว้ Backlog ที่ยังทำไม่เสร็จใน Sprint นั้น จะถูกยกมา Sprint ถัดไปโดยอัตโนมัติทันที
 <p align="center">
-  <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b7ebaf7d69238448f9_jlufpEZ_j0GaXm5ng59_q2GSEAmIPMhDbflSfPqqDLHcpc20D-AOjV_2WTau8BmppmwZlTHKExYBzfU44vkDjxpUP_PU3JsLLJIZgmfWgGCxeI2k-XMsqm-vawmfQj5sAiW9Rhop%3Ds0.png" width=70% height=70%>
+  <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b7ebaf7d69238448f9_jlufpEZ_j0GaXm5ng59_q2GSEAmIPMhDbflSfPqqDLHcpc20D-AOjV_2WTau8BmppmwZlTHKExYBzfU44vkDjxpUP_PU3JsLLJIZgmfWgGCxeI2k-XMsqm-vawmfQj5sAiW9Rhop%3Ds0.png">
 </p>
 
 ### หน้า Dashboard กับ Report ที่หลากหลาย
