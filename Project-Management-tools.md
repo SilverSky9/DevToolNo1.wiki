@@ -8,6 +8,8 @@
 ![](https://luna1.co/07ba29.png)
 ### Timeline
 ![](https://luna1.co/330812.png)
+### Calendar
+![](https://luna1.co/9d53d5.png)
 - ข้อดี
   - สามารถดู Task ในรูปแบบ List, Board, Timeline และ Calendar
   - สามารถจัดลำดับความสำคัญของแต่ละ Task ได้
