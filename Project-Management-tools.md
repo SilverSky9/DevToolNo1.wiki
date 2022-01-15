@@ -1,5 +1,5 @@
 ## GitHub project
-![](https://docs.github.com/assets/cb-110288/images/help/projects/project-board-basic-kanban-template.png)
+![](https://www.img.in.th/images/57b5bc6f91a10baae1b54151cc0dd5d7.png)
 ### ทำไมถึงเลือกใช้ Github Project
 - มีระบบ Issues ของ Github อยู่ในตัว
 - สามารถเชื่อมกับระบบ Pull request ได้ 
