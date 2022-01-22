@@ -11,3 +11,14 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 ## Frontend
 
 ## backend
+![Back end](https://files.nopdon.com/Backend.png)
+### Design
+เลือกใช้ Django framework ในการใช้งานหลังบ้าน โดยมีหน้าที่จัดการงานหลังบ้านได้แก่
+* ทำการค้นหาโพสที่มี Title คล้ายกับสิ่งที่ผู้ใช้งานต้องการค้นหา
+* ทำการค้นหาโพสที่เกี่ยวข้อง เมื่อผู้ใช้งานเลือก Tags ที่ต้องการค้นหา
+* ตรวจสอบความถูกต้องของข้อมูลที่ Frontend ส่งมาเพื่อตรวจทานความถูกต้อง
+* ดูแลและจัดการ API ที่เกี่ยวข้องในการทำ CRUD ของ mongoDB Database
+### Test
+### Deploy
+
+## Database
