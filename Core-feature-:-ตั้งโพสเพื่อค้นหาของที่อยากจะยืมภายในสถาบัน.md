@@ -1,5 +1,5 @@
 # User flow
-
+[User flow](https://cdn.discordapp.com/attachments/931898163474866248/934814642834898994/2022-01-23_14.png)
 # UI flow
 
 # Acceptance tests
