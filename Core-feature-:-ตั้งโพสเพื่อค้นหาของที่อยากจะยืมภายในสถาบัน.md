@@ -4,7 +4,7 @@
 
 # Acceptance tests
 ![Acceptance tests](https://sv1.picz.in.th/images/2022/01/22/nAIx0e.png)
-Google Sheet : [Acceptance tests]https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
+Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
 
 # Technical
 
@@ -23,6 +23,6 @@ Google Sheet : [Acceptance tests]https://docs.google.com/spreadsheets/d/18ljhKHo
 * สามารถทำ unittest สำหรับการทำ Unit Test ได้
 * Auto-discovery สำหรับการ Test modules และ functions ได้
 ### Deploy
-เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Python3 เป็น docker images 
+เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 
 ## Database
