@@ -3,6 +3,11 @@
 # UI flow
 
 # Acceptance tests
+
+| Case No. | Case Name | Case Description | Input | Expected Result | Test Result |
+| --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |
+| 17 | Filter Success | Filter Success | เลือก Tag ของใช้ และเครื่องครัว | โชว์หน้า Home Page ที่มีโพสTagของใช้ และ โพสที่มีTagเครื่องครัว | Pass |
+
 ![Acceptance tests](https://sv1.picz.in.th/images/2022/01/22/nAIx0e.png)
 Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
 
