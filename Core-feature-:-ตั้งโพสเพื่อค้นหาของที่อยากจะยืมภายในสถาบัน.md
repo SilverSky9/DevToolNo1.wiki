@@ -11,7 +11,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 ## Frontend
 
 ## backend
-![Back end](https://sv1.picz.in.th/images/2022/01/23/n2dyfv.png)
+![Back end](https://files.nopdon.com/Backend.png)
 ### Design
 เลือกใช้ Go Fiber Framework ในการใช้งานหลังบ้าน โดยมีหน้าที่จัดการงานหลังบ้านได้แก่
 * ทำการค้นหาโพสที่มี Title คล้ายกับสิ่งที่ผู้ใช้งานต้องการค้นหา
@@ -25,6 +25,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 
 ## Database
+![DB](https://files.nopdon.com/db.png)
 ### MongoDB Atlas
 เหตุผลที่เลือกใช้งาน mongoDB เนื่องจากเราต้องการเก็บข้อมูลในรูปแบบของ Object ซึ่งเหมาะสมกับการใช้งานเป็น
 ฐานข้อมูลที่ต้องการความหยืดหยุนสูง สามารถมีรูปแบบในการเก็บข้อมูลที่หลายรูปแบบ เหมาะสมกับการที่เราต้องการสร้างโพส คอมเมนต์ และข้อมูลที่เกี่ยวกับการยืม รวมทั้งการจัดเก็บ Token JWT ในการ
