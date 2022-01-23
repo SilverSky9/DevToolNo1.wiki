@@ -21,16 +21,15 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 ### Test
 เลือกใช้ Go Test เป็นเครื่องมือในการ Test ในภาษา Golang มีความสามารถในการทำการ test รูปแบบต่างๆ และมี Feature เข่น <Br/>
 * สามารถทำ unittest สำหรับการทำ Unit Test ได้
-* Auto-discovery สำหรับการ Test modules และ functions ได้
 ### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 
 ## Database
-### MongoDB
+### MongoDB Atlas
 เหตุผลที่เลือกใช้งาน mongoDB เนื่องจากเราต้องการเก็บข้อมูลในรูปแบบของ Object ซึ่งเหมาะสมกับการใช้งานเป็น
 ฐานข้อมูลที่ต้องการความหยืดหยุนสูง สามารถมีรูปแบบในการเก็บข้อมูลที่หลายรูปแบบ เหมาะสมกับการที่เราต้องการสร้างโพส คอมเมนต์ และข้อมูลที่เกี่ยวกับการยืม รวมทั้งการจัดเก็บ Token JWT ในการ
 
 ### Cloud mongoDB
-* เหตุผลที่เลือกใช้งาน cloud mongoDB 
+เหตุผลที่เลือกใช้งาน cloud mongoDB 
 * ใช้งานง่าย
 * เนื่องจากเป็น DB on cloud สามารถเข้าถึง
