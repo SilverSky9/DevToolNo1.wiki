@@ -1,5 +1,5 @@
 # User flow
-[User flow](https://files.nopdon.com/UIflow.png)
+![User flow](https://files.nopdon.com/UIflow.png)
 # UI flow
 
 # Acceptance tests
