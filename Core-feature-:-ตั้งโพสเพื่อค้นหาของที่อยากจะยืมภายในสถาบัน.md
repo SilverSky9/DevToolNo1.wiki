@@ -4,7 +4,7 @@
 
 # Acceptance tests
 ![Acceptance tests](https://sv1.picz.in.th/images/2022/01/22/nAIx0e.png)
-Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
+Google Sheet : [Acceptance tests](https://www.img.in.th/images/226d7426d3388181adfba8074efe762e.png)
 
 # Technical
 
