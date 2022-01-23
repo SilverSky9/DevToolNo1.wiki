@@ -19,6 +19,11 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 * ตรวจสอบความถูกต้องของข้อมูลที่ Frontend ส่งมาเพื่อตรวจทานความถูกต้อง
 * ดูแลและจัดการ API ที่เกี่ยวข้องในการทำ CRUD ของ mongoDB Database
 ### Test
+เลือกใช้ Pytest เป็นเครื่องมือในการ Test ในภาษา Python มีความสามารถในการทำการ test รูปแบบต่างๆ และมี Feature เข่น <Br/>
+* สามารถทำ unittest สำหรับการทำ Unit Test ได้
+* Auto-discovery สำหรับการ Test modules และ functions ได้
+* รองรับการใช้งานใน Python 3.6 ขึ้นไป
 ### Deploy
+เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Python3 เป็น docker images 
 
 ## Database
