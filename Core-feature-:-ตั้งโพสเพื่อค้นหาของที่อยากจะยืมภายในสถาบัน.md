@@ -14,7 +14,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 # Technical
 
 ## Frontend
-![](https://www.picz.in.th/image/frontend.n2Y9RN)
+![](https://sv1.picz.in.th/images/2022/01/23/n2Y9RN.png)
 ### Design
 เลือกใช้เป็น Next.js และใช้ framework เป็น react boostrap โดยจะมีหน้าหลักๆดังนี้
 1.Home page โดยจะมี feature ดังนี้
