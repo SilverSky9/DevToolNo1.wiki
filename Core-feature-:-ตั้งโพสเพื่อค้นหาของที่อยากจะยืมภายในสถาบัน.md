@@ -15,7 +15,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 
 ## Frontend
 ![](https://www.picz.in.th/image/frontend.n2Y9RN)
-###Design
+### Design
 เลือกใช้เป็น Next.js และใช้ framework เป็น react boostrap โดยจะมีหน้าหลักๆดังนี้
 1.Home page โดยจะมี feature ดังนี้
 - search product เป็นการที่ให้ผู้ใช้หาโพสที่ตัวเองต้องการโดยจะเป็น realtime search เมื่อพิมพ์ในช่อง search เสร็จจะทำการแสดงผลให้เลยทันที
@@ -26,7 +26,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 - Add detail post เป็นส่วนที่ผู้ใช้ต้องใส่ข้อมูลรายละเอียดที่ตัวเองต้องการ
 - Select catagory จะสามารถเลือกได้ 1 tag ต่อ 1 โพส เพื่อให้คนที่มาตามหาหรือใช้ยืมนั้น ค้นหาได้ง่ายขึ้น
 
-###Test
+### Test
 - UI เป็นไปตามที่ design เอาไว้
 - สามารถแสดงผลโพสที่ค้นหาได้อย่างถูกต้อง
 -  สามารถแสดงข้อมูลและรูปภาพโพสได้
@@ -36,7 +36,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 - สามารถเลือกและจัด tag ได้อย่างถูกต้อง
 - มีการ Validate ข้อมูลก่อนโพสได้
 
-###Deploy
+### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Nginx เป็น docker images
 
 
