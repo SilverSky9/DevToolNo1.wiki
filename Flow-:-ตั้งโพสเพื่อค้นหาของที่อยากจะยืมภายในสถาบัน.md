@@ -71,7 +71,50 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 ### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 ## API
+### Get Post By Post Id
+End point: /getpostbyid/10 <br/>
+Method: `Get` <br/>
+Request : 
+```
+{
+  
+}
+```
 
+Response : 
+```
+{
+  "Status": 200,
+  "product_name": "Gucci Belt",
+  "product_option": "lend",
+  "product_type": "belt",
+  "product_tag": "gucci",
+  "location": "RNP",
+} 
+```
+
+### Create 
+End point: /getpostbyid <br/>
+Method: `Post` <br/>
+Request : 
+```
+{
+  "product_name": "Gucci Belt",
+  "product_option": "lend",
+  "product_type": "belt",
+  "product_tag": "gucci",
+  "location": "RNP",
+  "phone_number": "0812345678",
+  "address": "Uplace"
+}
+```
+```
+Response : 
+{
+  "Status": 200,
+  "pin_code": "123456"
+}
+```
 
 ## Database
 ![DB](https://files.nopdon.com/db.png)
