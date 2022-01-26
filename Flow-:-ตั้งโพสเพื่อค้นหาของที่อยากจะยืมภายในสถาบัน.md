@@ -57,7 +57,7 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Nginx เป็น docker images
 
 
-## backend
+## Backend
 ![Back end](https://files.nopdon.com/Backend1.png)
 ### Design
 เลือกใช้ Go Fiber Framework ในการใช้งานหลังบ้าน โดยมีหน้าที่จัดการงานหลังบ้านได้แก่
@@ -70,14 +70,13 @@ Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKH
 * สามารถทำ unittest สำหรับการทำ Unit Test ได้
 ### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
+## API
+
 
 ## Database
 ![DB](https://files.nopdon.com/db.png)
 ### MongoDB Atlas
-เหตุผลที่เลือกใช้งาน mongoDB เนื่องจากเราต้องการเก็บข้อมูลในรูปแบบของ Object ซึ่งเหมาะสมกับการใช้งานเป็น
+เต้องการเก็บข้อมูลในรูปแบบของ Object ซึ่งเหมาะสมกับการใช้งานเป็น
 ฐานข้อมูลที่ต้องการความหยืดหยุนสูง สามารถมีรูปแบบในการเก็บข้อมูลที่หลายรูปแบบ เหมาะสมกับการที่เราต้องการสร้างโพส คอมเมนต์ และข้อมูลที่เกี่ยวกับการยืม รวมทั้งการจัดเก็บ Token JWT ในการจัดการสิทธิ์การเข้าถึงและอายุของโพส
 
-### Cloud mongoDB
-เหตุผลที่เลือกใช้งาน cloud mongoDB 
-* ใช้งานง่าย
-* เนื่องจากเป็น DB on cloud สามารถเข้าถึงได้ง่ายจากทุกที่
+
