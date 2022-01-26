@@ -23,8 +23,18 @@
 
 # Acceptance tests
 
-![n2YTuV.jpg](https://files.nopdon.com/test-case2.jpg)
-Google Sheet : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
+### ตัวอย่าง Acceptance Tests Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะยืมภายในสถาบัน <br/>
+สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะยืมภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
+| Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
+|:--------:|:-----------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
+|     1    | Search By Title Success |   ค้นหาโพสสำเร็จ   | เครื่องคิดเลข |    แสดงโพสที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page    | โชว์โพสที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
+|     2    |   Search By Title Fail  |  ค้นหาโพสไม่สำเร็จ  | เครื่องคิดเลข | แสดงข้อความที่หน้า Home Page ว่าไม่มีโพสที่เกี่ยวข้องกับตำค้นหานี้ | ไม่โชว์โพสที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
+|     3    | Filter Success          |  Filter Success  |  เลือก Tag ของใช้ และเครื่องครัว   |      โชว์หน้า Home Page ที่มีโพสTagของใช้ และ โพสที่มีTagเครื่องครัว                                       |    Pass  |
+|     4    | Filter Fail             |  Filter Fail     |  เลือก Tag ของใช้ และเครื่องครัว   |      Error Message :: Failure (ไม่มีโพสที่เกี่ยวข้อง)                             |  Fail    |
+|     5    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
+|     6    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
+
+
 
 # Technical
 
