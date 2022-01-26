@@ -21,7 +21,7 @@
 
 
 
-# Acceptance tests
+# Acceptance Tests
 
 ### ตัวอย่าง Acceptance Tests Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะยืมภายในสถาบัน <br/>
 สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะยืมภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
