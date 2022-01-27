@@ -3,7 +3,7 @@
 
 # User flow
 ### ในมุมมองแบ่งตาม Page
-![](https://www.i-pic.info/i/LDtb114712.jpg)
+![](https://www.i-pic.info/i/LDtb114712)
 ### ในมุมมองการทำงาน
 
 
