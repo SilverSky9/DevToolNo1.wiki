@@ -13,18 +13,4 @@
 # Acceptance Tests
 
 
-## API
-### Delete post 
-End point: ``/Delete`` <br/>
-Request : 
-```json
-{
-  "PIN": 654321,
-}
-```
-Response : 
-```json
-{
-  "Status": 200,
-}
-```
+# API
