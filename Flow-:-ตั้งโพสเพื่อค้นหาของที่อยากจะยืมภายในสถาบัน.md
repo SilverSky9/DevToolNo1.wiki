@@ -88,11 +88,13 @@ Response :
 ```
 {
   "status": 200,
-  "product_name": "Gucci Belt",
-  "product_option": "lend",
-  "product_type": "belt",
-  "product_tag": "gucci",
-  "location": "RNP"
+  "data": {
+    "product_name": "Gucci Belt",
+    "product_option": "lend",
+    "product_type": "belt",
+    "product_tag": "gucci",
+    "location": "RNP"
+  }
 } 
 ```
 
@@ -104,18 +106,18 @@ Response :
 {
   "status": 200,
   "data": [{
-  "product_name": "Gucci Belt",
-  "product_option": "lend",
-  "product_type": "belt",
-  "product_tag": "gucci",
-  "location": "RNP"
+    "product_name": "Gucci Belt",
+    "product_option": "lend",
+    "product_type": "belt",
+    "product_tag": "gucci",
+    "location": "RNP"
   }, 
   {
-  "product_name": "Green Tea",
-  "product_option": "borrow",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "College"
+    "product_name": "Green Tea",
+    "product_option": "borrow",
+    "product_type": "drink",
+    "product_tag": "tea",
+    "location": "College"
   }]
 }
 ```
@@ -128,18 +130,18 @@ Response :
 {
   "status": 200,
   "data": [{
-  "product_name": "Red Tea",
-  "product_option": "lend",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "RNP"
+    "product_name": "Red Tea",
+    "product_option": "lend",
+    "product_type": "drink",
+    "product_tag": "tea",
+    "location": "RNP"
   }, 
   {
-  "product_name": "Green Tea",
-  "product_option": "borrow",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "College"
+    "product_name": "Green Tea",
+    "product_option": "borrow",
+    "product_type": "drink",
+    "product_tag": "tea",
+    "location": "College"
   }]
 }
 ```
@@ -152,18 +154,18 @@ Response :
 {
   "status": 200,
   "data": [{
-  "product_name": "Green Shirt",
-  "product_option": "lend",
-  "product_type": "cloth",
-  "product_tag": "shirt",
-  "location": "RNP"
+    "product_name": "Green Shirt",
+    "product_option": "lend",
+    "product_type": "cloth",
+    "product_tag": "shirt",
+    "location": "RNP"
   }, 
   {
-  "product_name": "Green Tea",
-  "product_option": "borrow",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "College"
+    "product_name": "Green Tea",
+    "product_option": "borrow",
+    "product_type": "drink",
+    "product_tag": "tea",
+    "location": "College"
   }]
 }
 ```
@@ -176,18 +178,18 @@ Response :
 {
   "status": 200,
   "data": [{
-  "product_name": "Cola",
-  "product_option": "lend",
-  "product_type": "drink",
-  "product_tag": "cola",
-  "location": "RNP"
+    "product_name": "Cola",
+    "product_option": "lend",
+    "product_type": "drink",
+    "product_tag": "cola",
+    "location": "RNP"
   }, 
   {
-  "product_name": "Green Tea",
-  "product_option": "borrow",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "College"
+    "product_name": "Green Tea",
+    "product_option": "borrow",
+    "product_type": "drink",
+    "product_tag": "tea",
+    "location": "College"
   }]
 }
 ```
@@ -211,7 +213,9 @@ Request :
 Response : 
 {
   "status": 200,
-  "pin_code": "123456"
+  "data": {
+    "pin_code": "123456"
+  }
 }
 ```
 
