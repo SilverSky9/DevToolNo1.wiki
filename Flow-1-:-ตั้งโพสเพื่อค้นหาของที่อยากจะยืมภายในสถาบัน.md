@@ -219,47 +219,6 @@ Response :
 }
 ```
 
-### Edit Post
-End point: `/post/edit` <br/>
-Method: `Put` <br/>
-Request : 
-```
-{
-  "post_id": 10,
-  "pin_code": "123456",
-  "product_name": "Black Tea",
-  "product_option": "lend",
-  "product_type": "drink",
-  "product_tag": "tea",
-  "location": "RNP",
-  "phone_number": "0812345678",
-  "address": "Uplace"
-}
-```
-```
-Response : 
-{
-  "status": 200
-}
-```
-
-### Delete Post
-End point: `/post/delete` <br/>
-Method: `Delete` <br/>
-Request : 
-```
-{
-  "post_id": 10,
-  "pin_code": "123456"
-}
-```
-```
-Response : 
-{
-  "status": 200
-}
-```
-
 ## Database
 ![DB](https://files.nopdon.com/db.png)
 ### MongoDB Atlas
