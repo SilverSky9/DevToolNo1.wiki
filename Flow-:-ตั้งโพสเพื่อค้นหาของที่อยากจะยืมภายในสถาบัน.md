@@ -82,15 +82,8 @@
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 ## API
 ### Get Post By Post Id
-End point: /getpostbyid/10 <br/>
+End point: /post/getpostbyid/10 <br/>
 Method: `Get` <br/>
-Request : 
-```
-{
-  
-}
-```
-
 Response : 
 ```
 {
@@ -99,12 +92,108 @@ Response :
   "product_option": "lend",
   "product_type": "belt",
   "product_tag": "gucci",
-  "location": "RNP",
+  "location": "RNP"
 } 
 ```
 
-### Create 
-End point: /getpostbyid <br/>
+### Get All Post
+End point: /post/getall <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "Status": 200,
+  [{
+  "product_name": "Gucci Belt",
+  "product_option": "lend",
+  "product_type": "belt",
+  "product_tag": "gucci",
+  "location": "RNP"
+  }, 
+  {
+  "product_name": "Green Tea",
+  "product_option": "borrow",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "College"
+  }]
+}
+```
+
+### Get Post By Tag
+End point: /post/getbytag/tea <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "Status": 200,
+  [{
+  "product_name": "Red Tea",
+  "product_option": "lend",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "RNP"
+  }, 
+  {
+  "product_name": "Green Tea",
+  "product_option": "borrow",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "College"
+  }]
+}
+```
+
+### Get Post By Name
+End point: /post/getbyname/green <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "Status": 200,
+  [{
+  "product_name": "Green Shirt",
+  "product_option": "lend",
+  "product_type": "cloth",
+  "product_tag": "shirt",
+  "location": "RNP"
+  }, 
+  {
+  "product_name": "Green Tea",
+  "product_option": "borrow",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "College"
+  }]
+}
+```
+
+### Get Post By Type
+End point: /post/getbytype/drink <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "Status": 200,
+  [{
+  "product_name": "Cola",
+  "product_option": "lend",
+  "product_type": "drink",
+  "product_tag": "cola",
+  "location": "RNP"
+  }, 
+  {
+  "product_name": "Green Tea",
+  "product_option": "borrow",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "College"
+  }]
+}
+```
+
+### Create Post
+End point: /post/create <br/>
 Method: `Post` <br/>
 Request : 
 ```
@@ -123,6 +212,47 @@ Response :
 {
   "Status": 200,
   "pin_code": "123456"
+}
+```
+
+### Edit Post
+End point: /post/edit <br/>
+Method: `Put` <br/>
+Request : 
+```
+{
+  "post_id": 10,
+  "pin_code": "123456",
+  "product_name": "Black Tea",
+  "product_option": "lend",
+  "product_type": "drink",
+  "product_tag": "tea",
+  "location": "RNP",
+  "phone_number": "0812345678",
+  "address": "Uplace"
+}
+```
+```
+Response : 
+{
+  "Status": 200
+}
+```
+
+### Delete Post
+End point: /post/delete <br/>
+Method: `Delete` <br/>
+Request : 
+```
+{
+  "post_id": 10,
+  "pin_code": "123456"
+}
+```
+```
+Response : 
+{
+  "Status": 200
 }
 ```
 
