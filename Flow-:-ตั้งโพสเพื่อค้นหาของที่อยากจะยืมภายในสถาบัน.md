@@ -87,7 +87,7 @@ Method: `Get` <br/>
 Response : 
 ```
 {
-  "Status": 200,
+  "status": 200,
   "product_name": "Gucci Belt",
   "product_option": "lend",
   "product_type": "belt",
@@ -102,8 +102,8 @@ Method: `Get` <br/>
 Response : 
 ```
 {
-  "Status": 200,
-  [{
+  "status": 200,
+  "data": [{
   "product_name": "Gucci Belt",
   "product_option": "lend",
   "product_type": "belt",
@@ -126,8 +126,8 @@ Method: `Get` <br/>
 Response : 
 ```
 {
-  "Status": 200,
-  [{
+  "status": 200,
+  "data": [{
   "product_name": "Red Tea",
   "product_option": "lend",
   "product_type": "drink",
@@ -150,8 +150,8 @@ Method: `Get` <br/>
 Response : 
 ```
 {
-  "Status": 200,
-  [{
+  "status": 200,
+  "data": [{
   "product_name": "Green Shirt",
   "product_option": "lend",
   "product_type": "cloth",
@@ -174,8 +174,8 @@ Method: `Get` <br/>
 Response : 
 ```
 {
-  "Status": 200,
-  [{
+  "status": 200,
+  "data": [{
   "product_name": "Cola",
   "product_option": "lend",
   "product_type": "drink",
@@ -210,7 +210,7 @@ Request :
 ```
 Response : 
 {
-  "Status": 200,
+  "status": 200,
   "pin_code": "123456"
 }
 ```
@@ -235,7 +235,7 @@ Request :
 ```
 Response : 
 {
-  "Status": 200
+  "status": 200
 }
 ```
 
@@ -252,7 +252,7 @@ Request :
 ```
 Response : 
 {
-  "Status": 200
+  "status": 200
 }
 ```
 
