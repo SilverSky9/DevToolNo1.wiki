@@ -82,7 +82,7 @@
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 ## API
 ### Get Post By Post Id
-End point: /post/getpostbyid/10 <br/>
+End point: `/post/getpostbyid/10` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -97,7 +97,7 @@ Response :
 ```
 
 ### Get All Post
-End point: /post/getall <br/>
+End point: `/post/getall` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -121,7 +121,7 @@ Response :
 ```
 
 ### Get Post By Tag
-End point: /post/getbytag/tea <br/>
+End point: `/post/getbytag/tea` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -145,7 +145,7 @@ Response :
 ```
 
 ### Get Post By Name
-End point: /post/getbyname/green <br/>
+End point: `/post/getbyname/green` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -169,7 +169,7 @@ Response :
 ```
 
 ### Get Post By Type
-End point: /post/getbytype/drink <br/>
+End point: `/post/getbytype/drink` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -193,7 +193,7 @@ Response :
 ```
 
 ### Create Post
-End point: /post/create <br/>
+End point: `/post/create` <br/>
 Method: `Post` <br/>
 Request : 
 ```
@@ -216,7 +216,7 @@ Response :
 ```
 
 ### Edit Post
-End point: /post/edit <br/>
+End point: `/post/edit` <br/>
 Method: `Put` <br/>
 Request : 
 ```
@@ -240,7 +240,7 @@ Response :
 ```
 
 ### Delete Post
-End point: /post/delete <br/>
+End point: `/post/delete` <br/>
 Method: `Delete` <br/>
 Request : 
 ```
