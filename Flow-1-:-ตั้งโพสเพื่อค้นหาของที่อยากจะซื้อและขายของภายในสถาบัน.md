@@ -1,4 +1,4 @@
-# Flow : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อของภายในสถาบัน
+# Flow : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อและขายของภายในสถาบัน
 
 
 # User flow
@@ -23,8 +23,8 @@
 
 # Acceptance Tests
 
-### ตัวอย่าง Acceptance Tests Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อของภายในสถาบัน <br/>
-สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อของภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
+### ตัวอย่าง Acceptance Tests Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อและขายของภายในสถาบัน <br/>
+สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสเพื่อค้นหาของที่อยากจะซื้อและขายของภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
 | Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
 |:--------:|:-----------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
 |     1    | Search By Title Success |   ค้นหาโพสสำเร็จ   | เครื่องคิดเลข |    แสดงโพสที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page    | โชว์โพสที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
