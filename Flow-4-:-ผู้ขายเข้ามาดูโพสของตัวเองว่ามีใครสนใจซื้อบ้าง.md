@@ -12,10 +12,21 @@
 # UI flow
 ### Part 1
 ![ui-flow](https://files.nopdon.com/devtools/Flow4-uiflow1.png)
-[Full image](https://files.nopdon.com/devtools/Flow4-uiflow1.png)
+[Full image](https://files.nopdon.com/devtools/Flow4-uiflow1.png)<Br/>
+เมื่อผู้ใช้งานที่เป็นเจ้าของโพส ต้องการเข้ามาดูรายชื่อคนที่สนใจในสินค้าของเราจะมีขั้นตอนการทำงานดังนี้
+* คลิก ปุ่ม ``option`` บนขวาเลือก ``View`` 
+* จะมีหน้าต่าง modal ขึ้นมาเพื่อให้ผู้ใช้ยืนยันตัวตนว่าเป็นเจ้าของโพสจริง
+* เจ้าของโพสกรอก PIN 4 หลัก ที่ได้จากเมื่อมีการสร้างโพสเสร็จสิ้น แล้วกด Confirm
+* เมื่อ PIN 4 หลักถูกต้องจะสามารถเข้ามารายชื่อผู้ที่ต้องการซื้อสินค้าของโพสนี้ได้
+* เลือกรายชื่อที่ต้องการติดต่อกลับโดยกดปุ่ม ``Select``
+* จะแสดง modal ที่ขึ้นรายละเอียดของคนที่ต้องการซื้อสินค้า
+
 ### Part 2
 ![ui-flow](https://files.nopdon.com/devtools/Flow4-uiflow2.png)
-[Full image](https://files.nopdon.com/devtools/Flow4-uiflow2.png)
+[Full image](https://files.nopdon.com/devtools/Flow4-uiflow2.png)<Br/>
+> ผู้ใช้งานสามารถเลือก ``Cancel`` เพื่อทำการยกเลิกการขายกับผู้สนใจคนนี้ <Br/>
+> ผู้ใช้งานสามารถเลือก ``Complete`` เพื่อทำการจบการขายกับผู้สนใจคนนี้ <Br/>
+> ผู้ใช้งานสามารถเลือก ``Back`` เพื่อย้อนกลับการไปหน้า View post details
 
 # Acceptance Tests
 
