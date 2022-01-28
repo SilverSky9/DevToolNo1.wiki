@@ -3,6 +3,7 @@
 
 # User flow
 ### ในมุมมองแบ่งตาม Page
+![user-flow](https://files.nopdon.com/devtools/flow4-userflow.png)
 
 ### ในมุมมองการทำงาน
 
