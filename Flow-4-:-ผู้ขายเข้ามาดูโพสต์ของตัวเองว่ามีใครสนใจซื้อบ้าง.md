@@ -31,5 +31,13 @@
 # Acceptance Tests
 ### ตัวอย่าง Acceptance Tests Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง <br/>
 ดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit#gid=316030227)
-
+|Case No.|      Case Name       | Case Description |    Input   |               Expected Result               |              Test Result             |
+|:------:|:--------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
+|1       |
+|2       |
+|3       |
+|4       |
+|5       |
+|6       |
+|7       |
 # API
