@@ -15,13 +15,14 @@
 ดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 2 : การจัดการโพสต์ที่ตั้งไปแล้ว (แก้ไข / ลบ)](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit#gid=274414651)
 |Case No.|      Case Name       | Case Description |    Input   |               Expected Result               |              Test Result             |
 |:------:|:--------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
-|1       |Edit Post Success     |แก้ไขโพสต์สำเร็จ     |PIN CODE, Toggle ต้องการขาย / ต้องการซื้อ, Product Name, Address, Product Detail, Photos |ผู้ใช้สามารแก้ไขโพสต์ได้ |โชว์โพสต์พร้อมข้อมูลที่ถูกแก้ไขแล้วที่หน้า Home Page| 
-|2       |Edit Post Fail        |แก้ไขโพสต์ไม่สำเร็จ |PIN CODE, - , - , Address, Product Detail, Photos |ผู้ใช้ไม่สามารแก้ไขโพสต์ได้เนื่องจากกรอกข้อมูลไม่ครบ และแสดงข้อความ "ไม่สามารถบันทึกได้ กรุณากรอกข้อมูลให้ครบถ้วน" |โชว์ Error Message ที่หน้า Create Post|
+|1       |Edit Post Success     |แก้ไขโพสต์สำเร็จ     |PIN CODE, Toggle ต้องการขาย / ต้องการซื้อ, Product Name, Product Type, Address, Product Detail, Photos |ผู้ใช้สามารแก้ไขโพสต์ได้ |โชว์โพสต์พร้อมข้อมูลที่ถูกแก้ไขแล้วที่หน้า Home Page| 
+|2       |Edit Post Fail        |แก้ไขโพสต์ไม่สำเร็จ |PIN CODE, Toggle ต้องการขาย / ต้องการซื้อ, (-) , (-) , Address, Product Detail, Photos |ผู้ใช้ไม่สามารแก้ไขโพสต์ได้เนื่องจากกรอกข้อมูลไม่ครบ และแสดงข้อความ "ไม่สามารถบันทึกได้ กรุณากรอกข้อมูลให้ครบถ้วน" |โชว์ Error Message ที่หน้า Create Post|
 |3       |Delete Post Success   |ลบโพสต์สำเร็จ |PIN CODE |ลบโพสต์สำเร็จ และนำผู้ใช้กลับไปที่หน้า Home Page |โชว์หน้า Home Page หลังจากลบโพสต์สำเร็จ |
 |4       |Delete Post Fail      |ลบโพสต์ไม่สำเร็จ |ไม่มี PIN CODE | ลบโพสต์สำเร็จ เนื่องจากไม่มี PIN CODE |Fail |
 |5       |ไม่มี PIN CODE          |ผู้ใช้จำ PIN CODE ไม่ได้ หรือไม่ได้บันทึกรูปไว้ |ไม่มี PIN CODE |ผู้ใช้ไม่สามารถแก้ไขโพสต์ หรือ ลบโพสต์ได้ เนื่องจากไม่มี PIN CODE ของโพสต์นี้ |ไม่สามารถแก้ไข หรือ ลบโพสต์ได้ |
 |6       |มี PIN CODE            |ผู้ใช้จำ PIN CODE ได้ |PIN CODE |ผู้ใช้กรอก PIN CODE ที่หน้า Modal และสามารถเข้าแก้ไขโพสต์ หรือ ลบโพสต์ได้ |นำผู้ใช้กลับมาที่หน้า Home page หลังจากแก้ไขโพสต์ หรือ ลบโพสต์สำเร็จ|
 
+** (-) = ไม่ได้กรอกข้อมูล
 
 
 
