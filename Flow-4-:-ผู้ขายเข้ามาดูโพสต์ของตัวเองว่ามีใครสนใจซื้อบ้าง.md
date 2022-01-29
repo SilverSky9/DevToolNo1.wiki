@@ -1,4 +1,4 @@
-# Flow : ผู้ขายเข้ามาดูโพสของตัวเองว่ามีใครสนใจซื้อบ้าง
+# Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง
 
 
 # User flow
@@ -29,6 +29,7 @@
 > ผู้ใช้งานสามารถเลือก ``Back`` เพื่อย้อนกลับการไปหน้า View post details
 
 # Acceptance Tests
-
+### ตัวอย่าง Acceptance Tests Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง <br/>
+ดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit#gid=316030227)
 
 # API
