@@ -19,8 +19,8 @@
 
 
 # Acceptance Tests
-### ตัวอย่าง Acceptance Tests Flow 5 : ค้นหาของที่ต้องการซื้อ/ขาย <br/>
-สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 5 : ค้นหาของที่ต้องการซื้อ/ขาย]()
+### ตัวอย่าง Acceptance Tests Flow 5 : ค้นหาโพสต์ของที่ต้องการซื้อ/ขายจากช่องค้นหา <br/>
+สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 5 : ค้นหาโพสต์ของที่ต้องการซื้อ/ขายจากช่องค้นหา]()
 | Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
 |:--------:|:-----------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
 |     1    | Search By Keyword Success |   ค้นหาโพสต์สำเร็จ   | เครื่องคิดเลข |    แสดงโพสต์ที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page    | โชว์โพสต์ที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
@@ -137,30 +137,6 @@ Response :
     "product_option": "lend",
     "product_type": "cloth",
     "product_tag": "shirt",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
-### Get Post By Type
-End point: `/post/getbytype/drink` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Cola",
-    "product_option": "lend",
-    "product_type": "drink",
-    "product_tag": "cola",
     "location": "RNP"
   }, 
   {
