@@ -3,16 +3,16 @@
 
 # User flow
 ### ในมุมมองแบ่งตาม Page
-![User Flow]()
+![User Flow](https://imgz.io/images/2022/01/30/User_flow5.jpg)
 > 
 
 ### ในมุมมองการทำงาน
-![user Flow 2]()
+![user Flow 2](https://imgz.io/images/2022/01/30/User_flow5.jpg)
 
 
 
 # UI flow
-![UI flow]()
+![UI flow](https://imgz.io/images/2022/01/30/UI_flow5.jpg)
 > 
 
 
