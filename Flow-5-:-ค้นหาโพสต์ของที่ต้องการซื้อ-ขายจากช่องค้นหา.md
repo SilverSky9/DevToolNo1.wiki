@@ -31,7 +31,7 @@
 # Technical
 
 ## Frontend
-![](https://files.nopdon.com/frontend.png)
+![]()
 ### Design
 เลือกใช้เป็น Next.js และใช้ framework เป็น react boostrap โดยจะมีหน้าหลักๆดังนี้ <br>
 **1.Home page โดยจะมี feature ดังนี้**
