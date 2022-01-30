@@ -3,7 +3,7 @@
 
 # User flow
 ### ในมุมมองแบ่งตาม Page
-![user-flow](https://bpicc.cc/i/nBSP76)
+![user-flow](https://sv1.picz.in.th/images/2022/01/30/npScpy.png)
 
 
 ### ในมุมมองการทำงาน
