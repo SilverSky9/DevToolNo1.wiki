@@ -103,30 +103,6 @@ Response :
 }
 ```
 
-### Get Post By Tag
-End point: `/post/getbytag/tea` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Red Tea",
-    "product_option": "lend",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
 ### Get Post By Name
 End point: `/post/getbyname/green` <br/>
 Method: `Get` <br/>
