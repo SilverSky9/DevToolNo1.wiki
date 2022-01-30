@@ -64,73 +64,10 @@
 ### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 ## API
-### Get Post By Post Id
-End point: `/post/getpostbyid/10` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": {
-    "product_name": "Gucci Belt",
-    "product_option": "lend",
-    "product_type": "belt",
-    "product_tag": "gucci",
-    "location": "RNP"
-  }
-} 
-```
 
-### Get All Post
-End point: `/post/getall` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Gucci Belt",
-    "product_option": "lend",
-    "product_type": "belt",
-    "product_tag": "gucci",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
 
-### Get Post By Tag
-End point: `/post/getbytag/tea` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Red Tea",
-    "product_option": "lend",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
-### Get Post By Name
-End point: `/post/getbyname/green` <br/>
+### Filter posts by product category and type of post
+End point: `/getbyfilter/shirt/lend` <br/>
 Method: `Get` <br/>
 Response : 
 ```
@@ -144,14 +81,19 @@ Response :
     "location": "RNP"
   }, 
   {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
+    "product_name": "Blue Shirt",
+    "product_option": "lend",
+    "product_type": "cloth",
+    "product_tag": "shirt",
     "location": "College"
   }]
 }
 ```
+
+
+
+
+
 
 ## Database
 ![DB](https://files.nopdon.com/db.png)
