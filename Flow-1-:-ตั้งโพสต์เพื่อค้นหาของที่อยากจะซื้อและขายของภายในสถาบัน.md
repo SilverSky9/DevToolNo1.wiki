@@ -25,9 +25,12 @@
 สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสต์เพื่อค้นหาของที่อยากจะซื้อและขายของภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit#gid=1391857246)
 | Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
 |:--------:|:-----------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
-|     1    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
-|     2    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
+|1         |Create Post Success| สร้างโพสต์ต้องการขาย / ต้องการซื้อสำเร็จ| Toggle ต้องการขาย / ต้องการซื้อ, Product Name, Product Type, Address, Product Detail, Photos| สร้างโพสต์การขายของสำเร็จ และแสดงโพสต์ที่หน้า Home Page| แสดงโพสต์การขายของที่พึ่งสร้างที่หน้า Home Page|
+|2         |Create Post Fail| สร้างโพสต์ต้องการขาย / ต้องการซื้อไม่สำเร็จ| (-), Product Name, Product Type, (-), Product Detail, Photos| สร้างโพสต์การขายของไม่สำเร็จ และแสดงข้อความ "ไม่สามารถสร้างโพสต์ได้ กรุณากรอกข้อมูลให้ครบถ้วน"| โชว์ Error Message ที่หน้า Create Post|
+|     3    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
+|     4    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
 
+* (-) = ไม่ได้กรอกข้อมูล
 
 
 # Technical
