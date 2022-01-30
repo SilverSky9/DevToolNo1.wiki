@@ -3,6 +3,8 @@
 
 # User flow
 ### ในมุมมองแบ่งตาม Page
+![user-flow](https://bpicc.cc/i/nBSP76)
+[Full image](https://bpicc.cc/i/nBSP76)
 
 ### ในมุมมองการทำงาน
 
