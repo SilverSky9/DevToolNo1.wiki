@@ -9,7 +9,7 @@
 
 
 # UI flow
-![](https://sv1.picz.in.th/images/2022/01/27/n8yXC9.jpg)
+![](https://sv1.picz.in.th/images/2022/01/30/npljDZ.jpg)
 >- หน้า home page สามารถเลือกดูสินค้าที่สนใจ และสามารถกดเข้าไปดูคำอธิบายของสินค้าได้<br>
 >
 >**Modal เป็นส่วนที่ถูกแบ่งเป็น 2 ผู้ใช้งาน**
