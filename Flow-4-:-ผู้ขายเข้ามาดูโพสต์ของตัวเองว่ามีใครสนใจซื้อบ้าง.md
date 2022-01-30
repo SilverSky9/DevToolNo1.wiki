@@ -27,40 +27,6 @@
 > ผู้ใช้งานสามารถเลือก ``Cancel`` เพื่อทำการยกเลิกการขายกับผู้สนใจคนนี้ <Br/>
 > ผู้ใช้งานสามารถเลือก ``Complete`` เพื่อทำการจบการขายกับผู้สนใจคนนี้ <Br/>
 > ผู้ใช้งานสามารถเลือก ``Back`` เพื่อย้อนกลับการไปหน้า View post details
-# Technical
-## Frontend
-![](https://files.nopdon.com/frontend.png)
-[Full image](https://files.nopdon.com/frontend.png)
-### Design
-เลือกใช้เป็น Next.js และใช้ framework เป็น react boostrap โดยจะมีหน้าหลักๆดังนี้ <br>
-**1.Home page โดยจะมี feature ดังนี้**
-- search product เป็นการที่ให้ผู้ใช้หาโพสที่ตัวเองต้องการโดยจะเป็น realtime search เมื่อพิมพ์ในช่อง search เสร็จจะทำการแสดงผลให้เลยทันที
-- Get product เป็นการที่ผู้ใช้เข้ามาในหน้าเว็บ จะเห็นโพสล่าสุดที่ทุกคนสร้างมา
-- Filter by tag เป็นการค้นหาโพสโดยใช้ tag ในการค้นหาทำให้ง่ายและครอบคลุมกับสิ่งของที่เราต้องการมากยิ่งขึ้น<br>
-
-### Test
-- UI เป็นไปตามที่ design เอาไว้
-- สามารถแสดงผลโพสที่ค้นหาได้อย่างถูกต้อง
--  สามารถแสดงข้อมูลและรูปภาพโพสได้
-
-### Deploy
-เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Nginx เป็น docker images
-
-
-## Backend
-![Back end](https://files.nopdon.com/Backend1.png)<Br/>
-[Full image](https://files.nopdon.com/Backend1.png)
-### Design
-เลือกใช้ Go Fiber Framework ในการใช้งานหลังบ้าน โดยมีหน้าที่จัดการงานหลังบ้านได้แก่
-* ทำการค้นหาโพสที่มี Title คล้ายกับสิ่งที่ผู้ใช้งานต้องการค้นหา
-* ทำการค้นหาโพสที่เกี่ยวข้อง เมื่อผู้ใช้งานเลือก Tags ที่ต้องการค้นหา
-* ตรวจสอบความถูกต้องของข้อมูลที่ Frontend ส่งมาเพื่อตรวจทานความถูกต้อง
-* ดูแลและจัดการ API ที่เกี่ยวข้องในการทำ CRUD ของ mongoDB Database
-### Test
-เลือกใช้ Go Test เป็นเครื่องมือในการ Test ในภาษา Golang มีความสามารถในการทำการ test รูปแบบต่างๆ และมี Feature เข่น <Br/>
-* สามารถทำ unittest สำหรับการทำ Unit Test ได้
-### Deploy
-เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 
 # Acceptance Tests
 ### ตัวอย่าง Acceptance Tests Flow 4 : ผู้ขายเข้ามาดูโพสต์ของตัวเองว่ามีใครสนใจซื้อบ้าง <br/>
