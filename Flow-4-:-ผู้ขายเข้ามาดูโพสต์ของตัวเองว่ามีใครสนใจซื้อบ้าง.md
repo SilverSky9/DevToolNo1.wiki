@@ -78,3 +78,35 @@
 * Select, Cancel, Complete, Back เป็น Button type boolean
 * PIN CODE type int
 # API
+### Get all customer
+End point: `/getallcustomer/:post_id/:pin_code` <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "status": 200,
+  "data": [
+        {
+          "Name": "ชาวบ้าน 1",
+          "Phone": "02-2345678",
+          "location": "RNP",
+      }
+  ]
+} 
+```
+### Get all customer
+End point: `/getallcustomer/:post_id/:pin_code` <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "status": 200,
+  "data": [
+        {
+          "Name": "ชาวบ้าน 1",
+          "Phone": "02-2345678",
+          "location": "RNP",
+      }
+  ]
+} 
+```
