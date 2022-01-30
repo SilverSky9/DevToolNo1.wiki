@@ -87,25 +87,49 @@ Response :
   "status": 200,
   "data": [
         {
+          "ObjectId" : "0124501233454"
           "Name": "ชาวบ้าน 1",
-          "Phone": "02-2345678",
-          "location": "RNP",
-      }
+        }
+        {
+          "ObjectId" : "0134657345456"
+          "Name": "ชาวบ้าน 2",
+        }
+        {
+          "ObjectId" : "045673456564"
+          "Name": "ชาวบ้าน 3",
+        }
   ]
 } 
 ```
-### Get all customer
-End point: `/getallcustomer/:post_id/:pin_code` <br/>
+### Get customer info
+End point: `/getcustomerinfo/:post_id/:user_id` <br/>
 Method: `Get` <br/>
+Request:
+```
+cookie: {
+   post : {[
+      {
+       post_id:  1, 
+       pin_code: 123456
+      },
+      {
+       post_id: 2,
+       pin_code: 275476
+      }
+   ]}
+ }
+```
 Response : 
 ```
 {
   "status": 200,
   "data": [
         {
+          "ObjectId" : "0124501233454"
           "Name": "ชาวบ้าน 1",
-          "Phone": "02-2345678",
+          "Contact": "02-2345678",
           "location": "RNP",
+          "description": "อยู่ใต้ฟ้าบนดิน และในใจเธอ"
       }
   ]
 } 
