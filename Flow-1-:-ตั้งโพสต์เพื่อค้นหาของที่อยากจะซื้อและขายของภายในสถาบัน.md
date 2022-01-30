@@ -29,6 +29,8 @@
 |2         |Create Post Fail| สร้างโพสต์ต้องการขาย / ต้องการซื้อไม่สำเร็จ| (-), Product Name, Product Type, (-), Product Detail, Photos| สร้างโพสต์การขายของไม่สำเร็จ และแสดงข้อความ "ไม่สามารถสร้างโพสต์ได้ กรุณากรอกข้อมูลให้ครบถ้วน"| โชว์ Error Message ที่หน้า Create Post|
 |     3    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
 |     4    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
+|5         | Internet Connected| Internet Connected Success| - | แสดงผลตามผลลัพธ์ที่ผู้ใช้ได้กระทำไปก่อนหน้า | Pass |
+|6         | Internet Unconnected| Internet Connected Fail| - | Error Message :: Failure (Internet Unconnected) | Fail |
 
 * (-) = ไม่ได้กรอกข้อมูล
 
