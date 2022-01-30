@@ -25,12 +25,8 @@
 สามารถดูรายละเอียดเต็ม ๆ ได้ที่ Google Sheet : [Flow 1 : ตั้งโพสต์เพื่อค้นหาของที่อยากจะซื้อและขายของภายในสถาบัน](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit#gid=1391857246)
 | Case No. |        Case Name        | Case Description |    Input   |               Expected Result               |              Test Result             |
 |:--------:|:-----------------------:|:----------------:|:----------:|:-------------------------------------------:|:------------------------------------:|
-|     1    | Search By Keyword Success |   ค้นหาโพสต์สำเร็จ   | เครื่องคิดเลข |    แสดงโพสต์ที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page    | โชว์โพสต์ที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
-|     2    |   Search By Keyword Fail  |  ค้นหาโพสต์ไม่สำเร็จ  | เครื่องคิดเลข | แสดงข้อความที่หน้า Home Page ว่าไม่มีโพสต์ที่เกี่ยวข้องกับคำค้นหานี้ | ไม่โชว์โพสต์ที่เกี่ยวข้องกับคำค้นหาที่หน้า Home Page |
-|     3    | Filter Success          |  Filter Success  |  เลือก Tag ของใช้ และเครื่องครัว   |      โชว์หน้า Home Page ที่มีโพส Tagของใช้ และ โพสที่มีTagเครื่องครัว                                       |    Pass  |
-|     4    | Filter Fail             |  Filter Fail     |  เลือก Tag ของใช้ และเครื่องครัว   |      Error Message :: Failure (ไม่มีโพสที่เกี่ยวข้อง)                             |  Fail    |
-|     5    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
-|     6    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
+|     1    |  Upload Product Photos Success  |  Upload Photos Success  |    อัปโหลดเป็นสกุลไฟล์รูปภาพ และมีขนาดไม่เกินที่กำหนด   |   แสดงรูปภาพที่ผู้ใช้ได้ทำการอัปโหลด                                          |  Pass    |
+|     2    |  Upload Product Photos Fail     |  Upload Photos Fail     |  อัปโหลดไฟล์ที่ไม่ใช่รูปภาพ หรือมีขนาดเกินที่กำหนด |  Error Message :: Failure (ไม่ใช่ไฟล์รูปภาพ หรือไฟล์มีขนาดเกินที่กำหนด) | Fail |
 
 
 
@@ -53,9 +49,6 @@
 
 ### Test
 - UI เป็นไปตามที่ design เอาไว้
-- สามารถแสดงผลโพสที่ค้นหาได้อย่างถูกต้อง
--  สามารถแสดงข้อมูลและรูปภาพโพสได้
--  สามารถเลือก tag และแสดงผลตาม tag ที่ต้องการไว้ได้
 - สามารถอัพโหลดรูปภาพและแสดงบนโพสได้
 - สามารถพิมพ์และแสดงผลข้อมูลบนโพสได้
 - สามารถเลือกและจัด tag ได้อย่างถูกต้อง
@@ -108,78 +101,6 @@ Response :
     "product_option": "lend",
     "product_type": "belt",
     "product_tag": "gucci",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
-### Get Post By Tag
-End point: `/post/getbytag/tea` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Red Tea",
-    "product_option": "lend",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
-### Get Post By Name
-End point: `/post/getbyname/green` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Green Shirt",
-    "product_option": "lend",
-    "product_type": "cloth",
-    "product_tag": "shirt",
-    "location": "RNP"
-  }, 
-  {
-    "product_name": "Green Tea",
-    "product_option": "borrow",
-    "product_type": "drink",
-    "product_tag": "tea",
-    "location": "College"
-  }]
-}
-```
-
-### Get Post By Type
-End point: `/post/getbytype/drink` <br/>
-Method: `Get` <br/>
-Response : 
-```
-{
-  "status": 200,
-  "data": [{
-    "product_name": "Cola",
-    "product_option": "lend",
-    "product_type": "drink",
-    "product_tag": "cola",
     "location": "RNP"
   }, 
   {
