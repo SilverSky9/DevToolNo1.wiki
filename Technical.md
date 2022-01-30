@@ -24,6 +24,19 @@
 ### Deploy
 เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Nginx เป็น docker images
 
+## Backend
+![Back end](https://files.nopdon.com/Backend1.png)
+### Design
+เลือกใช้ Go Fiber Framework ในการใช้งานหลังบ้าน โดยมีหน้าที่จัดการงานหลังบ้านได้แก่
+* ทำการค้นหาโพสที่มี Title คล้ายกับสิ่งที่ผู้ใช้งานต้องการค้นหา
+* ทำการค้นหาโพสที่เกี่ยวข้อง เมื่อผู้ใช้งานเลือก Tags ที่ต้องการค้นหา
+* ตรวจสอบความถูกต้องของข้อมูลที่ Frontend ส่งมาเพื่อตรวจทานความถูกต้อง
+* ดูแลและจัดการ API ที่เกี่ยวข้องในการทำ CRUD ของ mongoDB Database
+### Test
+เลือกใช้ Go Test เป็นเครื่องมือในการ Test ในภาษา Golang มีความสามารถในการทำการ test รูปแบบต่างๆ และมี Feature เข่น <Br/>
+* สามารถทำ unittest สำหรับการทำ Unit Test ได้
+### Deploy
+เลือกใช้ Docker container และ Deploy โดยเลือกใช้ Golang เป็น docker images 
 
 
 ## Database
