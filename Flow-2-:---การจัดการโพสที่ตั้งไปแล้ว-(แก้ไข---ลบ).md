@@ -4,13 +4,19 @@
 # User flow
 ### ในมุมมองแบ่งตาม Page
 ![User-flow](https://www.img.in.th/images/f97a3ff26f624b907207f2106f9b64af.png)
+[Full Screen](https://www.img.in.th/images/f97a3ff26f624b907207f2106f9b64af.png)
+> * เริ่มจากผู้ใช้เข้าสู้หน้าหลักการใช้งาน 
+> * เมื่อต้องการแก้ไข / ลบ โพสต์ผู้ใช้ต้องทำการใส่ PIN ที่ได้รับมาในตอนแรกที่ได้ตั้งโพสต์ไว้เพื่อทำการยืนยันตัวตน
+> * หลังจากผู้ใช้ยืนยันตัวตนสำเร็จจะเข้าสู่หน้า Detail Post เพื่อทำการแก้ไข / ลบ โพสต์
+> * เมื่อทำการแก้ไข / ลบโพสต์สำเร็จจะกลับเข้าสู่หน้าหลักการใช้งาน
 
 
 ### ในมุมมองการทำงาน
 
 
 # UI flow
-
+![059a67d282588c1636a2750d9a9ca30b.png](https://www.img.in.th/images/059a67d282588c1636a2750d9a9ca30b.png)
+[Full Screen](https://www.img.in.th/images/059a67d282588c1636a2750d9a9ca30b.png)
 
 # Acceptance Tests
 ### ตัวอย่าง Acceptance Tests Flow 2 : การจัดการโพสต์ที่ตั้งไปแล้ว (แก้ไข / ลบ) <br/>
