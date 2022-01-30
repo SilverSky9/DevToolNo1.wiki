@@ -46,3 +46,38 @@
 
 
 # API
+### Get Post By Post Id
+End point: `/getbyid/3` <br/>
+Method: `Get` <br/>
+Response : 
+```
+{
+  "status": 200,
+  "data": {
+    "product_name": Hermes Bag",
+    "product_option": "sell",
+    "product_type": "bag",
+    "product_tag": "hermes ",
+    "location": "RNP"
+  }
+} 
+```
+
+### Get All Interester
+End point: `/interested` <br/>
+Method: `Put` <br/>
+Request: 
+```
+{
+ "name":"Aren",
+ "contant":"ig: earn_aren",
+ "description":"",
+ "location":"jinda",
+}
+```
+Response : 
+```
+{
+  "status": 200,
+}
+```
