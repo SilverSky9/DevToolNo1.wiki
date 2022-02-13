@@ -7,3 +7,6 @@
 
 # Killer Feature
 ### [killer Feature](https://github.com/SilverSky9/DevToolNo1/wiki/Killer-Feature)
+
+# Rules of teams
+
