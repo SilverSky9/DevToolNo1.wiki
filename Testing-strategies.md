@@ -49,4 +49,13 @@
 
 # Component test
 # Contract test
+### Contract Testing คืออะไร?
+การทดสอบในส่วนที่มีการต่อไปยัง external service หรือ Component อื่นๆ เพื่อทำการตรวจสอบ และ ทำให้มั่นใจว่า ส่วนที่เชื่อมต่อกันมันยังทำงานด้วยกันได้
+
+### เครื่องมือที่ใช้ช่วยในการทดสอบ
+- Pact
+- Pacto
+- Janus
+- Stubby
+
 # End-to-end test
