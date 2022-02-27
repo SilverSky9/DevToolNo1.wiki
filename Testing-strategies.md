@@ -106,7 +106,7 @@ Enduser หรือ Developers, Testers
 * ลดการเกิดบัค
 * ตรวจสอบการทำงานของ Flow
 
-End-to-End Testing Lifecycle
+### End-to-End Testing Lifecycle
 * Test planning : ระบุงานหลัก กำหนดการที่เกี่ยวข้อง และ resources
 * Test design : Test specifications, การสร้าง Test cases, การวิเคราะห์ความเสี่ยง, วิเคราะห์การใช้งาน, การกำหนดเวลา
 * Test execution : ทำการทดสอบด้วย Test cases และบันทึกผลการทดสอบลงเอกสาร
