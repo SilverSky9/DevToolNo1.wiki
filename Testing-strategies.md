@@ -47,7 +47,35 @@
  ทำงานได้ช้ากว่า unit testing หลายเท่า และยังยุ่งยากในการหา errors และสุดท้ายความเปราะบางและพังง่ายและยากต่อการ maintenance อีกด้วย
  เมื่อส่วนไหนพัง จะไม่สามารถระบุได้แน่นอน เพราะเป็นการทดสอบที่เกี่ยวข้องกับหลายระบบ
 
+### ผู้ที่มีหน้าที่ทำ Integration Testing 
+ ผู้ที่ทำคือ Tester
+### เครื่องมือที่ใช้
+
 # Component test
+* VectorCAST/C++
+* VectorCAST/Ada
+* Citrus Integration Testing
+* LDRA
+* SMART INTEGRATION TEST ACCELERATOR (SITA)
+* FitNesse
+* Rational Integration Tester
+* Protractor
+* TESSY
+* Validate MSG
+* Steam
+* Jasmine
+* eZscript
+* Spock for JAVA
+* Pioneerjs
+# Component test
+### Component Testing คืออะไร?
+ในการพัฒนา Web Application ในปัจจุบันส่วนใหญ่นักพัฒนาก็มักจะนิยมนำแนวคิดของการสร้าง “Web Components” มาใช้ในการพัฒนาเป็นส่วนใหญ่ และรวมถึง Web Frameworks ต่างๆที่มีความนิยมในปัจจุบันซึ่งได้มีการนำแนวคิดนี้มาใส่อยู่ด้วยเช่นกัน เนื่องจากเราจะสามารถ reuse components ได้ ดังนั้น Components testing ก็คือการทดสอบแต่ละ Component ที่สร้างขึ้นมานั่นเอง
+### เครื่องมือที่ใช้ช่วยในการทดสอบ
+* jsdom
+* Cypress
+* Node.js testing framework 
+* * jest
+* * mocha
 
 
 # Contract test
