@@ -11,7 +11,6 @@
 describe('Select com tag', () =>{
     before(() => {
         cy.visit("http://localhost:8080").wait(1000)
-
     })
     it('should com and click next btn', () =>{
         cy.get('button').contains('com').click().wait(1000)
@@ -31,14 +30,12 @@ describe('Select com tag', () =>{
 describe('Select com tag and undo click tag', ()=>{
     before(() => {
         cy.visit("http://localhost:8080").wait(1000)
-
     })
     it('should undo tag', () =>{
         cy.get('button').contains('com').click().wait(1000)
         cy.get('button').contains('com').click().wait(1000)
     })
 })
-
 ```
 > เป็นการทดสอบการเลือกประเภทสินค้าที่ชื่อว่า `com` และทำการยกเลิกการเลือกประเภทสินค้าชื่อว่า `com`
 
@@ -48,16 +45,12 @@ describe('Select com tag and undo click tag', ()=>{
 describe('Select all tag', () =>{
     before(() => {
         cy.visit("http://localhost:8080").wait(1000)
-
     })
     it('should display all tag display', () =>{
         cy.get('button').click({ multiple: true }).wait(1000)
         cy.get('#next-button').click().wait(1000)
-
     })
 })
-
-
 ``` 
 > เป็นการทดสอบการเลือกประเภทสินค้าทุกชนิดที่ระบบมี
 
@@ -76,17 +69,64 @@ describe('Select com tag and undo click tag and select food tag', ()=>{
         cy.get('#next-button').click().wait(1000)
     })
 })
-
 ```
 > การทดสอบการเลือกประเภทสินค้าชื่อ `com` `it` `food` และมีการยกเลิกการเลือกประเภทสินค้า ชื่อ `com`
 
 ## Component test
+### 1. ทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้า
+```
+describe('Search by title', () =>{
+    before(() =>{
+        cy.visit("http://localhost:8080/Home")
+    })
+    it('search "com"', () =>{
+        cy.get('input').type('com').wait(1000)
+        cy.get('#search').click().wait(1000)
+    })
+})
+```
+> * เป็นการทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้าที่ชื่อ `com` จากนั้นจะมีการกดปุ่ม `Search` 
+> * หลังจากการกดปุ่ม `Search` แล้วการแสดงผลของโพสต์จะเปลี่ยนไป โดยจะปรากฏขึ้นเฉพาะโพสต์ที่มีชื่อสินค้าตรงกับที่ได้ค้นหา
+
+
+### 2. ทดสอบการค้นหาโพสต์ด้วย blank space
+```
+describe('Search by blank space', () =>{
+    before(() =>{
+        cy.visit("http://localhost:8080/Home")
+    })
+    it('search "com"', () =>{
+        cy.get('#search').click().wait(1000)
+    })
+})
+
+```
+> * เป็นการทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้าด้วย blank space จากนั้นจะมีการกดปุ่ม `Search` 
+> * หลังจากการกดปุ่ม `Search` แล้วการแสดงผลของโพสต์จะเปลี่ยนไป โดยจะปรากฏขึ้นมาทุกโพสต์ที่อยู่ในระบบ
+
+
+### 2. ทดสอบการค้นหาโพสต์ด้วย blank space
+```
+describe('Search by blank space', () =>{
+    before(() =>{
+        cy.visit("http://localhost:8080/Home")
+    })
+    it('search "com"', () =>{
+        cy.get('#search').click().wait(1000)
+    })
+})
+
+```
+> * เป็นการทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้าด้วย blank space จากนั้นจะมีการกดปุ่ม `Search` 
+> * หลังจากการกดปุ่ม `Search` แล้วการแสดงผลของโพสต์จะเปลี่ยนไป โดยจะปรากฏขึ้นมาทุกโพสต์ที่อยู่ในระบบ
+
+
+
 ## End-to-end test
 ```
 describe('Select com tag', () =>{
     before(() => {
         cy.visit("http://localhost:8080").wait(1000)
-
     })
     it('should com and click next btn', () =>{
         cy.get('button').contains('com').click().wait(1000)   
@@ -101,7 +141,6 @@ describe('Select com tag', () =>{
         cy.contains('food').click().wait(1000)
         cy.get('input').type('thai').wait(1000)
         cy.get('#search').click().wait(1000)
-        
     })
 })
 ```
