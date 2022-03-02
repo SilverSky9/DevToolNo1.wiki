@@ -4,6 +4,82 @@
 
 # Frontend
 ## Unit test
+
+
+### 1. การทดสอบ function การเลือกประเภทสินค้า 1 ชนิด
+```
+describe('Select com tag', () =>{
+    before(() => {
+        cy.visit("http://localhost:8080").wait(1000)
+
+    })
+    it('should com and click next btn', () =>{
+        cy.get('button').contains('com').click().wait(1000)
+        cy.get('#next-button').click().wait(1000)
+        cy.get('#productName').contains("Computer 2").wait(1000)
+    })
+})
+```
+> เป็นการทดสอบการกดปุ่มชนิดสินค้า 1 ชนิดที่ชื่อว่า `com` 
+
+
+
+
+
+### 2. การทดสอบ function การเลือกประเภทสินค้า 1 ชนิดและยกเลิกการเลือกประเภทสินค้านั้นๆ
+```
+describe('Select com tag and undo click tag', ()=>{
+    before(() => {
+        cy.visit("http://localhost:8080").wait(1000)
+
+    })
+    it('should undo tag', () =>{
+        cy.get('button').contains('com').click().wait(1000)
+        cy.get('button').contains('com').click().wait(1000)
+    })
+})
+
+```
+> เป็นการทดสอบการเลือกประเภทสินค้าที่ชื่อว่า `com` และทำการยกเลิกการเลือกประเภทสินค้าชื่อว่า `com`
+
+
+### 3. การทดสอบ function การเลือกประเภทสินค้าทุกชนิด
+```
+describe('Select all tag', () =>{
+    before(() => {
+        cy.visit("http://localhost:8080").wait(1000)
+
+    })
+    it('should display all tag display', () =>{
+        cy.get('button').click({ multiple: true }).wait(1000)
+        cy.get('#next-button').click().wait(1000)
+
+    })
+})
+
+
+``` 
+> เป็นการทดสอบการเลือกประเภทสินค้าทุกชนิดที่ระบบมี
+
+
+### 4. การทดสอบ function การเลือกประเภทสินค้าหลายประเภทและมีการยกเลิกการเลือกประเภทสินค้าบางส่วน
+```
+describe('Select com tag and undo click tag and select food tag', ()=>{
+    before(() => {
+        cy.visit("http://localhost:8080").wait(1000)
+    })
+    it('should undo com tag and select food tag', () =>{
+        cy.get('button').contains('com').click().wait(1000)
+        cy.get('button').contains('it').click().wait(1000)
+        cy.get('button').contains('food').click().wait(1000)
+        cy.get('button').contains('com').click().wait(1000)
+        cy.get('#next-button').click().wait(1000)
+    })
+})
+
+```
+> การทดสอบการเลือกประเภทสินค้าชื่อ `com` `it` `food` และมีการยกเลิกการเลือกประเภทสินค้า ชื่อ `com`
+
 ## Component test
 ## End-to-end test
 ```
