@@ -95,7 +95,7 @@ describe('Search by blank space', () =>{
     before(() =>{
         cy.visit("http://localhost:8080/Home")
     })
-    it('search "com"', () =>{
+    it('search ""', () =>{
         cy.get('#search').click().wait(1000)
     })
 })
@@ -105,20 +105,36 @@ describe('Search by blank space', () =>{
 > * หลังจากการกดปุ่ม `Search` แล้วการแสดงผลของโพสต์จะเปลี่ยนไป โดยจะปรากฏขึ้นมาทุกโพสต์ที่อยู่ในระบบ
 
 
-### 2. ทดสอบการค้นหาโพสต์ด้วย blank space
+### 3. ทดสอบการค้นหาโพสต์ด้วย white space
 ```
-describe('Search by blank space', () =>{
+describe('Search by white space', () =>{
     before(() =>{
         cy.visit("http://localhost:8080/Home")
     })
-    it('search "com"', () =>{
+    it('search " "', () =>{
         cy.get('#search').click().wait(1000)
     })
 })
 
 ```
-> * เป็นการทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้าด้วย blank space จากนั้นจะมีการกดปุ่ม `Search` 
+> * เป็นการทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้าด้วย white space จากนั้นจะมีการกดปุ่ม `Search` 
 > * หลังจากการกดปุ่ม `Search` แล้วการแสดงผลของโพสต์จะเปลี่ยนไป โดยจะปรากฏขึ้นมาทุกโพสต์ที่อยู่ในระบบ
+
+### 4. ทดสอบการกรองโพสต์ด้วยประเภทของสินค้าครั้งละ 1 ชนิด
+```
+describe('Select tag in home page', () =>{
+    before(() =>{
+        cy.visit("http://localhost:8080/Home")
+    })
+    it('Select all tag in home page', () =>{
+        cy.get('.tag').eq(0).click().wait(1000)
+        cy.get('.tag').eq(1).click().wait(1000)
+        cy.get('.tag').eq(2).click().wait(1000)
+    })
+})
+```
+> * เป็นทดสอบการกรองโพสต์ด้วยประเภทของสินค้าครั้งละ 1 ชนิด
+> * หลังจากการกดปุ่มประเภทของสินค้าในแต่ละครั้งการแสดงผลของโพสต์จะเปลี่ยนไป โดยโพสต์ที่ปรากฏขึ้นจะถูกกรองตามประเภทสินค้าที่ได้เลือกกรอง
 
 
 
