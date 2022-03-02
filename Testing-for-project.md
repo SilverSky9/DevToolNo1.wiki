@@ -3,6 +3,10 @@
 ***
 
 # Frontend
+* ในการทดสอบหน้าบ้านเครื่องมือที่เลือกใช้คือ Cypress
+* มีการแบ่งการทดสอบออกเป็น 3 ระดับ คือ 1. Unit test 2. Component test 3. End-to-end test
+
+
 ## Unit test
 
 
