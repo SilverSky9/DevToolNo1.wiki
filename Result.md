@@ -7,6 +7,8 @@
 | 2              | การทดสอบ function การเลือกประเภทสินค้า 1 ชนิดและยกเลิกการเลือกประเภทสินค้านั้นๆ |    PASS        |
 | 3              |  การทดสอบ function การเลือกประเภทสินค้าทุกชนิด|         PASS   |
 | 4              | การทดสอบ function การเลือกประเภทสินค้าหลายประเภทและมีการยกเลิกการเลือกประเภทสินค้าบางส่วน |    PASS        |
+| 5              | การทดสอบการสร้าง Hash pin ของ pin generator ใน pin-services.go |    PASS        |
+| 6              | การทดสอบการเปรียบเทียบค่า Hash pin ของ compareHashedPin ใน pin-services.go |    PASS        |
 * Component test
 
 | No             | Test case|      Result |
