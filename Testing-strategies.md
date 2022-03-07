@@ -1,4 +1,4 @@
-# Unit test
+# # Unit test
 ### Unit test คืออะไร
  Unit testing เป็นวิธีการทดสอบการทำงานของซอฟแวร์ในแต่ละหน่วยในส่วนของ code ที่เล็กที่สุดใน application ที่สามารถทดสอบได้โดยตรวจสอบ behavior และ functionality ของ code ว่าทำงานได้อย่างถูกต้องหรือไม่ ใช้วิธีการทดสอบแบบ White Box Testing โดยถ้าเขียนซอฟแวร์ในรูปแบบเชิงวัตถุ (Object-Oriented Software) หน่วยที่ทดสอบอาจจะเป็น method function หรือ module ก็ได้ โดยทั่วไปการทำงานของหน่วยที่นำมาทดสอบจะมีการรับค่าเข้าไปเพื่อประมวลผลแล้วส่งผลลัพท์ออกมา และจะตรวจสอบกระบวนการดังกล่าวว่าเป็นไปตามที่ออกแบบไว้หรือไม่
 ### เทคนิคการทำ Unit testing
@@ -65,21 +65,7 @@
 ### เครื่องมือที่ใช้
 
 # Component test
-* VectorCAST/C++
-* VectorCAST/Ada
-* Citrus Integration Testing
-* LDRA
-* SMART INTEGRATION TEST ACCELERATOR (SITA)
-* FitNesse
-* Rational Integration Tester
-* Protractor
-* TESSY
-* Validate MSG
-* Steam
-* Jasmine
-* eZscript
-* Spock for JAVA
-* Pioneerjs
+
 # Component test
 ### Component Testing คืออะไร?
 ในการพัฒนา Web Application ในปัจจุบันส่วนใหญ่นักพัฒนาก็มักจะนิยมนำแนวคิดของการสร้าง “Web Components” มาใช้ในการพัฒนาเป็นส่วนใหญ่ และรวมถึง Web Frameworks ต่างๆที่มีความนิยมในปัจจุบันซึ่งได้มีการนำแนวคิดนี้มาใส่อยู่ด้วยเช่นกัน เนื่องจากเราจะสามารถ reuse components ได้ ดังนั้น Components testing ก็คือการทดสอบแต่ละ Component ที่สร้างขึ้นมานั่นเอง
