@@ -70,7 +70,7 @@
 ```
 
 ### Deploy
-* เป็นการทดสอบ Deploy
+* 
 ```
     stage('Deploy') {
         steps {
