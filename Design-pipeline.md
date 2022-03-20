@@ -1,5 +1,22 @@
 # Design pipeline
+ใช้  ``Jenkins`` ที่เป็น Software (Tool) ตัวนึงที่เอามาใช้ทำ CI/CD (Continuous Integration/Continuous Delivery) เพื่อให้เราสามารถที่จะผลิตและส่งมอบ Software ไปยังผู้ใช้ได้อย่างต่อเนื่อง เกิดความราบรื่น และลดต้นทุนด้านเวลาในระหว่างการพัฒนา Software โดยอาศัยหลักการของ Automation คือ การทำทุกอย่างให้เป็นไปอย่างอัตโนมัติ ดังนี้
+* การ Build Source Code
+* การทดสอบ (Test) Source Code
+* การ Release Source Code
+* การ Deploy Source Code ไปยัง Environment ต่าง ๆ
 
+### โดยเราออกแบบการเขียน steps ต่างๆ ใน pipeline ไว้ดังนี้
+* Pull code
+* Download dependency
+* Run unit test
+* Run component test
+* Deploy
+* Run E2E test
+* Code Coverage Report (ถ้ามี ถ้าไม่มีลบด้วย)
+
+โดยเราจะทำเขียน Pipeline ไว้บน Jenkins เลย มีข้อดี และข้อเสีย ดังนี้
+* ``ข้อดี`` ก็คือ เหมาะกับการทดลองเขียน Pipeline เพื่อทดสอบดูผลลัพธ์ เนื่องจากเราสามารถแก้ไข และทดสอบคำสั่งจาก Jenkins ได้ทันที
+* ``ข้อเสีย`` คือ ถ้ามีการย้าย Jenkins Server ต้องทำการเขียน Pipeline บน Jenkins Server ใหม่ทุกครั้ง เพราะไม่ได้ Save เป็น File เก็บไว้
 ## Frontend
 
 ### agent
