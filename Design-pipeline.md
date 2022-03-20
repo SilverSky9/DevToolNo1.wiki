@@ -149,11 +149,12 @@
 ### Unit testing
 * 
 ```
-    stage('Unit testing') {
-        steps {
+    stage('Unit test'){
+        steps{
             dir("backend"){
-                sh 'go run main.go'
-                sh 'go test ./... -cover'
+                dir("services"){
+                    sh 'go test pin-services.go pin-services_test.go -cover'
+                }
             }
         }
     }
@@ -170,3 +171,22 @@
     }
 ```
 
+### E2E Testing
+* 
+```
+    stage('E2E Testing') {
+        steps {
+            echo 'Now we skip E2E because we can\'t run docker'
+        }
+    }
+```
+
+### Noti
+* 
+```
+    stage('Noti') {
+        steps {
+            emailext body: 'Please check job Team-10-Backend ', subject: 'Team-10-Backend successful to CI/CD', to: '62070101@it.kmitl.ac.th'
+        }
+    }
+```
