@@ -19,7 +19,8 @@
 * ``ข้อเสีย`` คือ ถ้ามีการย้าย Jenkins Server ต้องทำการเขียน Pipeline บน Jenkins Server ใหม่ทุกครั้ง เพราะไม่ได้ Save เป็น File เก็บไว้
 
 # Frontend
-
+![1647797285382](https://user-images.githubusercontent.com/54405491/159174926-aad7b5a9-1b70-4462-9a36-642e19f80d7f.jpg)
+ * ไม่สามารถรัน Component test และ E2E ได้เนื่องจากใช้ Docker
 ### agent
 * เป็นคำสั่งที่เอาไว้บอก Jenkins ว่าจะให้ใช้ executor ตัวใดมา run คำสั่งใน stages ทั้งหมดนี้
 ```
