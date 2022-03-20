@@ -4,3 +4,4 @@
 * [WEEK 3](https://github.com/SilverSky9/DevToolNo1/wiki/Week-3)
 * [WEEK 4](https://github.com/SilverSky9/DevToolNo1/wiki/Week-4)
 * [WEEK 5](https://github.com/SilverSky9/DevToolNo1/wiki/Week-5)
+* [WEEK 6](https://github.com/SilverSky9/DevToolNo1/wiki/Week-6)
