@@ -112,7 +112,7 @@
     }
 ```
 ### environment
-*
+* เป็นการ config environment ของระบบ
 ```
     environment {
         GO114MODULE = 'on'
