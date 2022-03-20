@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/up1/workshop-tdd-nodejs-20201018.git'
+                git branch: 'main', url: 'https://github.com/SilverSky9/DevToolNo1.git'
             }
         }
         stage('Download dependency') {
