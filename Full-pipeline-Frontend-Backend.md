@@ -1,43 +1,50 @@
 # Frontend 
 ```
 pipeline {
-    agent {
-        docker { image 'maven:3.3.3'}
-    }
+    agent any
     stages {
         stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/SilverSky9/DevToolNo1.git'
+               git branch: 'dev', url: 'https://github.com/SilverSky9/DevToolNo1.git'
             }
         }
-        stage('Download dependency') {
+         stage('Download dependencies') {
             steps {
-                sh 'cd frontend'
+                dir("frontend") {
+                sh "pwd"
+                sh 'ls'
                 sh 'npm install'
+                }
             }
         }
-        stage('Run unit test') {
-            steps {
-                echo 'npm run test'
+        stage('Unit test'){
+            steps{
+                dir("frontend"){
+                    sh 'npm run test'
+                }
             }
         }
-        stage('Run component test') {
-            steps {
-                echo 'npm run test'
-            }
-        }
+        // stage('Component test') {
+        //     steps {
+        //         echo 'Skip'
+        //         // sh 'cd frontend'
+        //         //  sh 'pwd'
+        //         // sh 'cd /var/lib/jenkins/workspace/team-10-frontend/frontend'
+        //         // sh 'ls'
+        //         // sh 'apt-get install xvfb'
+        //          dir("frontend") {
+        //         sh 'npx cypress run --record --spec cypress/integration/component-test_spec.js'
+        //          }
+        //     }
+        // }
         stage('Deploy') {
             steps {
-                echo ''
-            }
-        }
-        stage('Run E2E test') {
-            steps {
-                echo ''
+                echo 'Test'
             }
         }
     }
 }
+
 ```
 # Backend
 ```
