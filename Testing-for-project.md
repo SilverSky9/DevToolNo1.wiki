@@ -10,71 +10,57 @@
 ## Unit test
 
 
-### 1. การทดสอบ function การเลือกประเภทสินค้า 1 ชนิด
+### 1. การทดสอบ render หน้า index
 ```
-describe('Select com tag', () =>{
-    before(() => {
-        cy.visit("http://localhost:8080").wait(1000)
-    })
-    it('should com and click next btn', () =>{
-        cy.get('button').contains('com').click().wait(1000)
-        cy.get('#next-button').click().wait(1000)
-        cy.get('#productName').contains("Computer 2").wait(1000)
-    })
-})
+  it("should render Index", () => {
+    shallow(<Index />);
+  });
 ```
-> เป็นการทดสอบการกดปุ่มชนิดสินค้า 1 ชนิดที่ชื่อว่า `com` 
-
-
-
-
-
-### 2. การทดสอบ function การเลือกประเภทสินค้า 1 ชนิดและยกเลิกการเลือกประเภทสินค้านั้นๆ
+### 2. การทดสอบ render ประเภทสินค้า
 ```
-describe('Select com tag and undo click tag', ()=>{
-    before(() => {
-        cy.visit("http://localhost:8080").wait(1000)
-    })
-    it('should undo tag', () =>{
-        cy.get('button').contains('com').click().wait(1000)
-        cy.get('button').contains('com').click().wait(1000)
-    })
-})
-```
-> เป็นการทดสอบการเลือกประเภทสินค้าที่ชื่อว่า `com` และทำการยกเลิกการเลือกประเภทสินค้าชื่อว่า `com`
+  it("render all tag", () => {
+    const wrapper = mount(<Index allTag={tag} />);
 
-
-### 3. การทดสอบ function การเลือกประเภทสินค้าทุกชนิด
+    expect(wrapper.find('ul').children().length).toBe(3)
+  });
 ```
-describe('Select all tag', () =>{
-    before(() => {
-        cy.visit("http://localhost:8080").wait(1000)
-    })
-    it('should display all tag display', () =>{
-        cy.get('button').click({ multiple: true }).wait(1000)
-        cy.get('#next-button').click().wait(1000)
-    })
-})
+### 3. การทดสอบการเรียก function 
+```
+  it("should add data to tag want", () => {
+    const mockFn = jest.fn()
+    const { queryByTestId } = render(
+      <Index allTag={tag} onClick={mockFn} />,
+    );
+    fireEvent.click(queryByTestId('button0'));
+    expect(queryByTestId('tagWant').childNodes.length).toBe(1);
+
+  });
 ``` 
-> เป็นการทดสอบการเลือกประเภทสินค้าทุกชนิดที่ระบบมี
+### 4. การทดสอบ render หน้า home
+```
+  it("should render Home", () => {
+        shallow(<Home tag={tag} />);
+    });
+
+``` 
+### 5. การทดสอบ render ประเภทสินค้า
+```
+    it("render all tag", () => {
+        const wrapper = shallow(<Home posted={posted} tag={tag} />);
+        expect(wrapper.find('ul').children().length).toBe(3)
+    });
+``` 
+### 6. การทดสอบ render โพสต์
+```
+    it("render all posts", () => {
+        const wrapper = shallow(<Home posted={posted} tag={tag} />);
+        expect(wrapper.find('ul').children().length).toBe(3)
+    });
+``` 
 
 
-### 4. การทดสอบ function การเลือกประเภทสินค้าหลายประเภทและมีการยกเลิกการเลือกประเภทสินค้าบางส่วน
-```
-describe('Select com tag and undo click tag and select food tag', ()=>{
-    before(() => {
-        cy.visit("http://localhost:8080").wait(1000)
-    })
-    it('should undo com tag and select food tag', () =>{
-        cy.get('button').contains('com').click().wait(1000)
-        cy.get('button').contains('it').click().wait(1000)
-        cy.get('button').contains('food').click().wait(1000)
-        cy.get('button').contains('com').click().wait(1000)
-        cy.get('#next-button').click().wait(1000)
-    })
-})
-```
-> การทดสอบการเลือกประเภทสินค้าชื่อ `com` `it` `food` และมีการยกเลิกการเลือกประเภทสินค้า ชื่อ `com`
+
+
 
 ## Component test
 ### 1. ทดสอบการค้นหาโพสต์ด้วยชื่อของสินค้า
