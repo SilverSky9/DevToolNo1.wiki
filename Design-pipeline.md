@@ -31,11 +31,46 @@
     }
 ```
 
-* ``stage('Download dependency')`` : เป็น stage ที่จะทำการ Download dependency ที่ต้องใช้ภายใน Project
-* ``stage('Run unit test')`` : 
-* ``stage('Run component test')`` : 
-* ``stage('Deploy')`` : 
-* ``stage('Run E2E test')`` : 
+### Run unit test
+* 
+```
+    stage('Run unit test') {
+        steps {
+            echo 'npm run test'
+        }
+    }
+```
+
+### Run component test
+* 
+```
+    stage('Run component test') {
+        steps {
+            echo 'npm run test'
+        }
+    }
+```
+
+### Deploy
+* 
+```
+    stage('Deploy') {
+        steps {
+            sh ''
+        }
+    }
+```
+
+### Run E2E test
+* 
+```
+    stage('Run E2E test') {
+        steps {
+            sh ''
+        }
+    }
+```
+
 
 
 
