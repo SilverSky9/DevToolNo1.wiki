@@ -186,7 +186,9 @@
 ```
     stage('Noti') {
         steps {
-            emailext body: 'Please check job Team-10-Backend ', subject: 'Team-10-Backend successful to CI/CD', to: '62070101@it.kmitl.ac.th'
+            emailext body: 'Please check job Team-10-Backend ', 
+            subject: 'Team-10-Backend successful to CI/CD', 
+            to: '62070101@it.kmitl.ac.th'
         }
     }
 ```
