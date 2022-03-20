@@ -70,7 +70,7 @@
 ```
 
 ### Deploy
-* 
+* เป็นการทดสอบ Deploy
 ```
     stage('Deploy') {
         steps {
@@ -104,7 +104,7 @@
 
 
 ### tools
-* 
+* เป็นการเรียกใช้ tools เพื่อนำมาใช้งาน
 ```
     tools {
         go 'Go 1.18'
