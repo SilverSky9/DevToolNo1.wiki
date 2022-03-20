@@ -1,5 +1,5 @@
 # Design pipeline
-ใช้  ``Jenkins`` ที่เป็น Software (Tool) ตัวนึงที่เอามาใช้ทำ CI/CD (Continuous Integration/Continuous Delivery) เพื่อให้เราสามารถที่จะผลิตและส่งมอบ Software ไปยังผู้ใช้ได้อย่างต่อเนื่อง เกิดความราบรื่น และลดต้นทุนด้านเวลาในระหว่างการพัฒนา Software โดยอาศัยหลักการของ Automation คือ การทำทุกอย่างให้เป็นไปอย่างอัตโนมัติ ดังนี้
+ใช้  ``Jenkins`` ที่เป็น Software (Tool) ที่ใช้ทำ CI/CD (Continuous Integration/Continuous Delivery) เพื่อให้เราสามารถที่จะผลิตและส่งมอบ Software ไปยังผู้ใช้ได้อย่างต่อเนื่อง เกิดความราบรื่น และลดต้นทุนด้านเวลาในระหว่างการพัฒนา Software โดยอาศัยหลักการของ Automation การทำทุกอย่างให้เป็นไปอย่างอัตโนมัติ ดังนี้
 * การ Build Source Code
 * การทดสอบ (Test) Source Code
 * การ Release Source Code
@@ -29,7 +29,7 @@
 ```
 
 ### Pull code
-* เป็น stage ที่จะทำการ Pull code จาก GitHub ลงมาที่เครื่อง
+* เป็น stage ที่จะทำการ Pull code จาก GitHub branch main
 ```
     stage('Pull code') {
         steps {
@@ -39,7 +39,7 @@
 ```
 
 ### Download dependency
-* เป็น stage ที่จะทำการ Download dependency ที่ต้องใช้ภายใน Project
+* เป็น stage ที่จะทำการ Download dependency ต่างๆ ด้วยคำสั่ง ``npm install``
 ```
     stage('Download dependency') {
         steps {
@@ -50,7 +50,7 @@
 ```
 
 ### Run unit test
-* 
+* ทำการทดสอบแบบ Unit Test ด้วยคำสั่ง ``npm run test``
 ```
     stage('Run unit test') {
         steps {
@@ -60,7 +60,7 @@
 ```
 
 ### Run component test
-* 
+* ทำการทดสอบแบบ Component Test ด้วยคำสั่ง ``npm run test``
 ```
     stage('Run component test') {
         steps {
@@ -80,7 +80,7 @@
 ```
 
 ### Run E2E test
-* 
+* ทำการทดสอบแบบ E2E test ด้วยคำสั่ง ``...``
 ```
     stage('Run E2E test') {
         steps {
@@ -123,7 +123,7 @@
 ```
 
 ### Pull code
-* เป็น stage ที่จะทำการ Pull code จาก GitHub ลงมาที่เครื่อง
+* เป็น stage ที่จะทำการ Pull code จาก GitHub branch main
 ```
     stage('Pull code') {
         steps {
@@ -133,7 +133,7 @@
 ```
 
 ### Download dependencies
-* 
+* เป็น stage ที่จะทำการ Download dependency ต่างๆ ด้วยคำสั่ง ``go mod tidy``
 ```
     stage('Download dependencies') {
         steps {
@@ -147,7 +147,7 @@
 
 
 ### Unit testing
-* 
+* ทำการทดสอบแบบ Unit Test ของฝั่ง Backend ด้วยคำสั่ง ``go test pin-services.go pin-services_test.go -cover``
 ```
     stage('Unit test'){
         steps{
@@ -162,7 +162,7 @@
 
 
 ### Deployment
-* 
+* ยัง deploy ไม่ได้ เพราะไม่สามารถ run docker ได้
 ```
     stage('Deployment') {
         steps {
@@ -172,7 +172,7 @@
 ```
 
 ### E2E Testing
-* 
+* ทำการทดสอบด้วย E2E Testing ไม่ได้ เพราะไม่สามารถ run docker ได้
 ```
     stage('E2E Testing') {
         steps {
@@ -181,8 +181,8 @@
     }
 ```
 
-### Noti
-* 
+### Notification
+* ทำการแจ้งเตือนไปที่ email 62070101@it.kmitl.ac.th เมื่อทำ CI/CD สำเร็จ
 ```
     stage('Noti') {
         steps {
