@@ -12,7 +12,6 @@
 * Run component test
 * Deploy
 * Run E2E test
-* Code Coverage Report (ถ้ามี ถ้าไม่มีลบด้วย)
 
 โดยเราจะเขียน Pipeline ไว้บน Jenkins เลย มีข้อดีและข้อเสีย ดังนี้
 * ``ข้อดี`` ก็คือ เหมาะกับการทดลองเขียน Pipeline เพื่อทดสอบดูผลลัพธ์ เนื่องจากเราสามารถแก้ไข และทดสอบคำสั่งจาก Jenkins ได้ทันที
@@ -22,10 +21,10 @@
 ![1647797285382](https://user-images.githubusercontent.com/54405491/159174926-aad7b5a9-1b70-4462-9a36-642e19f80d7f.jpg)
  * ไม่สามารถรัน Component test และ E2E ได้เนื่องจากใช้ Docker
 ### agent
-* เป็นคำสั่งที่เอาไว้บอก Jenkins ว่าจะให้ใช้ executor ตัวใดมา run คำสั่งใน stages ทั้งหมดนี้
+* any คือ ใช้ executor ใด ๆ ก็ได้
 ```
     agent {
-        docker { image 'maven:3.3.3'}
+        agent any
     }
 ```
 
@@ -44,8 +43,11 @@
 ```
     stage('Download dependency') {
         steps {
-            sh 'cd frontend'
-            sh 'npm install'
+            dir("frontend") {
+                sh "pwd"
+                sh 'ls'
+                sh 'npm install'
+            }
         }
     }
 ```
@@ -55,37 +57,9 @@
 ```
     stage('Run unit test') {
         steps {
-            echo 'npm run test'
-        }
-    }
-```
-
-### Run component test
-* ทำการทดสอบแบบ Component Test ด้วยคำสั่ง ``npm run test``
-```
-    stage('Run component test') {
-        steps {
-            echo 'npm run test'
-        }
-    }
-```
-
-### Deploy
-* 
-```
-    stage('Deploy') {
-        steps {
-            sh ''
-        }
-    }
-```
-
-### Run E2E test
-* ทำการทดสอบแบบ E2E test ด้วยคำสั่ง ``...``
-```
-    stage('Run E2E test') {
-        steps {
-            sh ''
+            dir("frontend"){
+                sh 'npm run test'
+            }
         }
     }
 ```
