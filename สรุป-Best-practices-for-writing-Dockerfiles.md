@@ -163,6 +163,93 @@ LABEL vendor2=ZENITH\ Incorporated
 LABEL com.example.release-date="2015-02-12"
 LABEL com.example.version.is-production=""
 ```
+Image สามารถมี label ได้มากกว่าหนึ่ง ก่อน Docker 1.10 แนะนําให้รวม lables ทั้งหมดไว้ในคําสั่ง LABEL เดียวเพื่อป้องกันไม่ให้มีการสร้าง extra layers สิ่งนี้ไม่จําเป็นอีกต่อไป แต่การรวม lables ยังได้รับการสนับสนุน
+
+```
+# Set multiple labels on one line
+LABEL com.example.version="0.0.1-beta" com.example.release-date="2015-02-12"
+```
+จากเนื้อหาข้างต้น สามารถเขียนเป็นแบบนี้ก็ได้
+```
+# Set multiple labels at once, using line-continuation characters to break long lines
+LABEL vendor=ACME\ Incorporated \
+  	com.example.is-beta= \
+      com.example.is-production="" \
+      com.example.version="0.0.1-beta" \
+      com.example.release-date="2015-02-12"
+```
+RUN
+แยกคำสั่ง ```RUN``` ที่ยาว หรือซับซ้อนออกเป็นหลายบรรทัดโดยคั่นด้วย backslashes เพื่อทำให้ Dockerfile อ่านง่ายขึ้น เข้าใจได้ง่าย และสามารถแก้ไขได้ง่าย
+apt-get
+น่าจะเป็นกรณีการใช้งานทั่วไปสำหรับ ```RUN``` คือแอปพลิเคชันของ ```apt-get``` เนื่องจากมันติดตั้งแพ็คเกจ คำสั่ง ```RUN apt-get``` จึงมี gotchas หลายตัวที่ต้องระวัง
+รวม ```RUN apt-get update``` เข้ากับ ```apt-get install``` ในคำสั่ง RUN เดียวกันเสมอ ตัวอย่างเช่น:
+```
+RUN apt-get update && apt-get install -y \
+	package-bar \
+	package-baz \
+	package-foo  \
+	&& rm -rf /var/lib/apt/lists/*
+```
+การใช้ ```apt-get update``` เพียงอย่างเดียวในคำสั่ง ```RUN``` ทำให้เกิดปัญหาในการแคช และภายหลัง ```apt-get install``` เกิดการล้มเหลว ตัวอย่างเช่น สมมติว่ามี Dockerfile:
+```
+# syntax=docker/dockerfile:1
+FROM ubuntu:18.04
+RUN apt-get update
+RUN apt-get install -y curl
+```
+หลังจากสร้าง image แล้ว เลเยอร์ทั้งหมดจะอยู่ในแคชของ Docker สมมติว่าทำการแก้ไข ```apt-get install``` ในภายหลังโดยเพิ่ม extra package:
+```
+# syntax=docker/dockerfile:1
+FROM ubuntu:18.04
+RUN apt-get update
+RUN apt-get install -y curl nginx
+```
+Docker เห็นว่าคำสั่งเริ่มต้นและคำสั่งที่แก้ไขนั้นเหมือนกันและนำแคชกลับมาใช้ใหม่จากขั้นตอนก่อนหน้า ด้วยเหตุนี้ ```apt-get update``` จึงไม่ทำงานเนื่องจาก build ใช้เวอร์ชันแคช เนื่องจากไม่มีการรัน ```apt-get update``` การ build จึงอาจได้รับแพ็กเกจ ```curl``` และ ```nginx``` เวอร์ชันที่ล้าสมัยได้
+การใช้ ```RUN apt-get update && apt-get install -y``` ช่วยให้ Dockerfile ของคุณติดตั้งแพ็คเกจเวอร์ชันล่าสุดโดยไม่มีการเข้ารหัสเพิ่มเติมหรือการแทรกแซงด้วย manual เทคนิคนี้เรียกว่า "cache busting" ยังสามารถดำเนินการป้องกันแคชได้โดยการระบุเวอร์ชันของแพ็คเกจ สิ่งนี้เรียกว่าการตรึงเวอร์ชัน ตัวอย่างเช่น:
+
+```
+RUN apt-get update && apt-get install -y \
+	package-bar \
+	package-baz \
+	package-foo=1.3.*
+```
+การตรึงเวอร์ชันบังคับให้บิลด์ดึงข้อมูลเวอร์ชันใดเวอร์ชันหนึ่งโดยไม่คำนึงถึงสิ่งที่อยู่ในแคช เทคนิคนี้ยังช่วยลดความล้มเหลวเนื่องจากการเปลี่ยนแปลงที่ไม่คาดคิดในแพ็คเกจที่จำเป็น
+ด้านล่างนี้เป็นคำสั่ง ```RUN``` ที่มีรูปแบบที่ดี ซึ่งแสดงให้เห็นคำแนะนำ ```apt-get``` ทั้งหมด
+
+```
+RUN apt-get update && apt-get install -y \
+	aufs-tools \
+	automake \
+	build-essential \
+	curl \
+	dpkg-sig \
+	libcap-dev \
+	libsqlite3-dev \
+	mercurial \
+	reprepro \
+	ruby1.9.1 \
+	ruby1.9.1-dev \
+	s3cmd=1.1.* \
+ && rm -rf /var/lib/apt/lists/*
+```
+อาร์กิวเมนต์ s3cmd ระบุเวอร์ชัน 1.1.* หากก่อนหน้านี้อิมเมจใช้เวอร์ชันเก่า การระบุเวอร์ชันใหม่จะทำให้แคชเสียหาย การใช้ ```apt-get update``` และทำให้แน่ใจได้ว่ามีการติดตั้งเวอร์ชันใหม่ การแสดงแพ็คเกจในแต่ละบรรทัดสามารถป้องกันข้อผิดพลาดในการทำซ้ำแพ็คเกจได้
+นอกจากนี้เมื่อ clean apt cache โดยการลบ ```/var/lib/apt/lists``` มันจะลดขนาดภาพลง เนื่องจาก apt cache ไม่ได้ถูกเก็บไว้ในเลเยอร์ เนื่องจากคำสั่ง ```RUN``` เริ่มต้นด้วย ```apt-get update``` แพ็คเกจแคชจะถูกรีเฟรชก่อนการ ```apt-get install``` เสมอ
+Official Debian and Ubuntu images จะเรียกใช้ apt-get clean โดยอัตโนมัติ ดังนั้นจึงไม่จำเป็นต้องเรียกใช้อีกครั้ง
+Using pipes
+คำสั่ง RUN บางคำสั่งขึ้นอยู่กับความสามารถในการ pipe เอาต์พุตของคำสั่งหนึ่งไปยังอีกคำสั่งหนึ่ง โดยใช้ pipe character (|) ดังในตัวอย่างต่อไปนี้:
+```
+RUN wget -O - https://some.site | wc -l > /number
+```
+Docker executes คำสั่งเหล่านี้โดยใช้ตัวแปล ```/bin/sh -c``` ซึ่งประเมินเฉพาะ code ที่ดำเนินการล่าสุดใน pipe เพื่อกำหนดความสำเร็จ ในตัวอย่างข้างต้น ขั้นตอนการ build สำเร็จ และสร้าง image ใหม่ขึ้น ตราบใดที่คำสั่ง ```wc -l``` สำเร็จ แม้ว่าคำสั่ง ```wget``` จะล้มเหลวก็ตาม
+หากต้องการให้คำสั่ง fail เนื่องจากเกิด error ในขั้นตอนใดๆ ใน pipe ให้เติม set -o pipefail && ไว้ข้างหน้าเพื่อให้แน่ใจว่าข้อผิดพลาดที่ไม่คาดคิดจะป้องกันไม่ให้ build  ทำสำเร็จโดยไม่ได้ตั้งใจ ตัวอย่างเช่น:
+```
+RUN set -o pipefail && wget -O - https://some.site | wc -l > /number
+```
+Not all shells support the ```-o pipefail``` option.
+กรณีเช่น ```dash``` บน image ที่ใช้ Debian ให้พิจารณาใช้รูปแบบ exec ของ ```RUN``` เพื่อเลือกเชลล์ที่สนับสนุนตัวเลือก ```pipefail``` อย่างชัดเจน ตัวอย่างเช่น:
+```
+RUN ["/bin/bash", "-c", "set -o pipefail && wget -O - https://some.site | wc -l > /number"]
+```
 
 
 # CMD
@@ -256,3 +343,5 @@ Dockerfile reference for the USER instruction
 - ควรใช้ workdir แทนคำสั่งจำพวก ``` RUN cd … && do-something ``` ซึ่งอ่าน และแก้ไขได้ยาก
 # ONBUILD
 - Images ที่สร้างด้วยคำสั่ง onbuild ควรมีแท็กแยก เช่น ```ruby:1.9-onbuild```, ```ruby:2.0-onbuild``` ซึ่งจะช่วยให้ไม่เกิดปัญหาเมื่อมีการใช้ ADD หรือ COPY ใน onbuild
+
+
