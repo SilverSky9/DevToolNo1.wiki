@@ -4,11 +4,15 @@
 | Date  | Build | Build Success | Build Failure |
 | - | - | - | - |
 | 2022/04/01  | 1  | 1 | 0 |
+| 2022/04/02  | 13  | 11 | 2 |
+| 2022/04/03  | 7  | 7 | 0 |
 
 ### Backend
 | Date  | Build | Build Success | Build Failure |
 | - | - | - | - |
 | 2022/04/01  | 1  | 1 | 0 |
+| 2022/04/02  | 18  | 11 | 7 |
+| 2022/04/03  | 6  | 6 | 0 |
 
 * [Docker image](https://github.com/SilverSky9/DevToolNo1/wiki/Docker-images-for-team-10)
 * สรุปการทำงาน wiki + code week 6
