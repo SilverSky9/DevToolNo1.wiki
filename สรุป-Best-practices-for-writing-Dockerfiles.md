@@ -91,6 +91,80 @@ RUN cat /somefile.txt
 EOF
 ```
 
+Build from a remote build context, using a Dockerfile from stdin
+
+ใช้ syntax -f หรือ --file  เพื่อระบุ Dockerfile ที่จะใช้ โดยใช้ยัติภังค์  
+(-) เป็นชื่อไฟล์เพื่อสั่งให้ Docker อ่าน Dockerfile จาก stdin: 
+```
+docker build [OPTIONS] -f- PATH
+```
+เราจะใช้ syntax นี้ในกรณีที่ต้องการสร้าง image จาก repository ที่ไม่มี Dockerfile หรือในกรณีที่ต้องการสร้าง custom Dockerfile โดยที่ไม่ต้องการ fork repository นั้นๆ
+ตัวอย่าง เป็นการสร้าง image ที่ใช้ Dockerfile จาก stdin โดยเพิ่มไฟล์ hello.c จาก  repository บน GitHub ที่มีชื่อว่า “hello-world”
+```
+docker build -t myimage:latest -f- https://github.com/docker-library/hello-world.git <<EOF
+FROM busybox
+COPY hello.c ./
+EOF
+```
+Exclude with .dockerignore
+หากต้องการแยกไฟล์ที่ไม่เกี่ยวข้องกับการสร้างเราจะใช้ .dockerignore โดยไฟล์นี้จะคล้าย .gitignore files
+Use multi-stage builds
+การสร้างแบบหลายขั้นตอนช่วยให้ลดขนาดของ image สุดท้ายโดยที่เราไม่จำเป็นต้องลดจำนวนเลเยอร์และไฟล์เลย นั้นเป็นเพราะว่า image ถูกสร้างขึ้นมาในขั้นตอนสุดท้ายในกระบวนการสร้าง เราจึงสามารถย่อขนาดเลเยอร์ของ image ได้โดยการใช้ leveraging build cache
+ตัวอย่าง หากเราต้องการสร้าง image  ที่ประกอบไปด้วยหลายเลเยอร์ เราสามารถเรียงจาก การเปลี่ยนแปลงน้อยไปมาก
+Don’t install unnecessary packages
+เพื่อลดความซับซ้อน ลดขนาดไฟล์ ลดจำนวน dependencies ลดเวลาในการสร้าง ต้องหลีกเลี่ยงการติดตั้งแพ็คเกจที่ไม่จำเป็น
+
+
+
+
+Decouple applications
+การแยกแอปพลิเคชันออกเป็นหลายคอนเทนเนอร์ช่วยให้นำคอนเทนเนอร์กลับมาใช้ใหม่ได้ง่ายขึ้น
+ควรจำกัดคอนเทนเนอร์แต่ละคอนเทนเนอร์ไว้ที่กระบวนการเดียว
+ควรทำให้คอนเทนเนอร์ให้สะอาดมากที่สุด หากมีคอนเทนเนอร์ใดที่ต้องติดต่อสื่สารกันควรใช้ Docker container networks เพื่อเช็คให้แน่ใจว่าแต่ละคอนเทนเนอร์สามารถสื่อสารกันได้ 
+
+Minimize the number of layers
+ควรลดจำนวนเลเยอร์ใน image ให้น้อยเท่าที่จะทำได้เพื่อเพิ่มประสิทธิภาพในการทำงาน และเราสามารถเพิ่มฟีเจอร์ต่างๆ ต่อไปนี้เพื่อ ลดข้อจำกัดคือ
+ใช้เฉพาะคำสั่ง RUN, COPY, ADD เพื่อสร้างเลเยอร์และใช้คำสั่งอื่นๆ เพื่อสร้าง image ชั่วคราวและไม่ควรเพิ่มขนาดของการสร้าง
+หากเป็นไปได้ ให้ใช้การสร้างแบบหลายขั้นตอน และคัดลอกเฉพาะสิ่งที่ต้องการลงใน image สุดท้ายเท่านั้น 
+Sort multi-line arguments
+ควรจัดเรียงอาร์กิวเมนต์หลายบรรทัดโดยเรียงตามตัวอักษรและตัวเลข เพื่อช่วยหลีกเลี่ยงวามซ้ำซ้อนของแพ็คเกจและทำให้รายการอัปเดตง่ายขึ้นมาก และหากมีการ PRs ให้อ่านและ review ได้ง่ายขึ้นมากยิ่งขึ้น
+การใช้การเว้นวรรคก่อนแบ็กสแลช (\) ก็สามารถนำมาปรับใช้ได้
+
+ตัวอย่าง 
+```
+RUN apt-get update && apt-get install -y \
+  bzr \
+  cvs \
+  git \
+  mercurial \
+  subversion \
+  && rm -rf /var/lib/apt/lists/*
+```
+
+
+Leverage build cache
+เมื่อสร้าง image  Docker จะทำงานตาม Dockerfile โดยดำเนินการตามลำดับที่ระบุ เมื่อตรวจสอบแต่ละคำสั่งแล้ว Docker จะค้นหา image ที่มีอยู่ในแคชซึ่งสามารถนำมาใช้ซ้ำได้ แทนที่จะสร้างอิมเมจใหม่
+หากไม่ต้องการใช้แคชสามารถใช้ตัวเลือก --no-cache=true บนคำสั่ง build ได้
+
+
+Dockerfile instructions
+FROM
+ถ้าเป็นไปได้ให้ใช้ official Images ที่เป็นปัจจุบันเป็นพื้นฐานสําหรับ Images แนะนําให้ใช้ Alpine Image เนื่องจากมีขนาดเล็ก (ปัจจุบันมีขนาดต่ํากว่า 6 MB) ในขณะที่ยังเป็นแบบ full Linux distribution
+
+LABEL
+สามารถเพิ่ม lable ให้กับ Image ได้เพื่อช่วยจัดระเบียบ Images ของโปรเจค, บันทึกข้อมูลใบอนุญาต เพื่อช่วยในระบบอัตโนมัติ หรือด้วยเหตุผลอื่นๆ สำหรับแต่ละ lable ให้เพิ่มบรรทัดที่ขึ้นต้นด้วย ```LABEL``` และตามด้วย key-value อย่างน้อยหนึ่งคู่ ตัวอย่างต่อไปนี้แสดงรูปแบบต่างๆ ที่รองรับ
+
+Strings ที่มีช่องว่างต้องยกมาหรือเว้นวรรค อักขระอยู่ในเครื่องหมายคำพูดภายใน (") จะต้องถูกยกเว้นด้วย
+```
+# Set one or more individual labels
+LABEL com.example.version="0.0.1-beta"
+LABEL vendor1="ACME Incorporated"
+LABEL vendor2=ZENITH\ Incorporated
+LABEL com.example.release-date="2015-02-12"
+LABEL com.example.version.is-production=""
+```
+
+
 # CMD
  
 - ควรใช้คำสั่ง CMD เพื่อ run image ร่วมกับอาร์กิวเมนต์ใดๆ CMD ควรใช้ในรูปแบบของ 
