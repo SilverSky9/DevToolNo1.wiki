@@ -88,4 +88,4 @@ Dockerfile reference for the USER instruction
 - เพื่อความชัดเจน และน่าเชื่อถือ workdirควรใช้กับ absolute paths เสมอ 
 - ควรใช้ workdir แทนคำสั่งจำพวก ``` RUN cd … && do-something ``` ซึ่งอ่าน และแก้ไขได้ยาก
 # ONBUILD
-- Images ที่สร้างด้วยคำสั่ง onbuild ควรมีแท็กแยก เช่น ruby:1.9-onbuild, ruby:2.0-onbuild ซึ่งจะช่วยให้ไม่เกิดปัญหาเมื่อมีการใช้ ADD หรือ COPY ใน onbuild
+- Images ที่สร้างด้วยคำสั่ง onbuild ควรมีแท็กแยก เช่น ```ruby:1.9-onbuild```, ```ruby:2.0-onbuild``` ซึ่งจะช่วยให้ไม่เกิดปัญหาเมื่อมีการใช้ ADD หรือ COPY ใน onbuild
