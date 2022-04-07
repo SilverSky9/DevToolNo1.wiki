@@ -27,3 +27,6 @@
 ## Don’t install unnecessary packages
 * ไม่ติดตั้ง Package ที่ไม่มีความจำเป็นใน Dockerfile
 เพื่อไม่ให้ขนาดของ Docker image ใหญ่จนเกินไป และใช้เวลานานในการ Build จึงไม่ควรติดตั้ง Packge ที่ไม่ใช้งานหรือไม่มีความจำเป็นในการใช้งาน Docker
+## RUN
+![image](https://user-images.githubusercontent.com/30598909/162218226-56eaaada-5b93-46b7-bec7-318d04abda9b.png)
+* แยกคำสั่งออกมาเป็น Array เพื่อทดการใช้งานคำสั่งในรูปแบบ String เพื่อลดความผิดพลาดในการพิมพ์ Spacebar ในคำสั่ง
