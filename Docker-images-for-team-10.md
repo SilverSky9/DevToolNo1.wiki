@@ -17,3 +17,13 @@
 * ติดตั้ง package 
 * Build static file และ export ออกมา
 * นำ Output จาก Stage Build นำมา Deploy ใน Path ของ nginx
+# Best practices in Dockerfile
+## Dockerfile instructions
+* ใช้ Alpine ในการใช้งานเป็น Base OS ของ Docker container ที่เป็น Linux distributes ที่มีขนาดเล็ก เพื่อไม่ให้ขนาดของ Docker image มีขนาดใหญ่เกินไป โดยปัจจุบันมีขนาดที่น้อยกว่า 6 MB <Br>
+![image](https://user-images.githubusercontent.com/30598909/162216132-5b1172a9-5d45-40b5-abd2-aeacad0cc52e.png)
+## Use multi-stage builds
+* ใช้งาน multi-stage builds ใน Dockerfile ของ front end เพื่อช่วยลด Layer ในการทำงานของ Dockerfile 
+![image](https://user-images.githubusercontent.com/30598909/162216318-80b183f5-c6b7-479e-b11b-e7da3915fa75.png)
+## Don’t install unnecessary packages
+* ไม่ติดตั้ง Package ที่ไม่มีความจำเป็นใน Dockerfile
+เพื่อไม่ให้ขนาดของ Docker image ใหญ่จนเกินไป และใช้เวลานานในการ Build จึงไม่ควรติดตั้ง Packge ที่ไม่ใช้งานหรือไม่มีความจำเป็นในการใช้งาน Docker
