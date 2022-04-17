@@ -12,8 +12,8 @@
 * ### หลังการทำ Feature
 | No.          | Name        | Line Change (%)| No. of Commit (%)|
 |:------------:|:-----------:|:----------------:|:----------------:|
-|1             |Nutchayaporn |     22%         |                31%|
-|2             |Pawaris      |     12%         |                13%|
+|1             |Nutchayaporn |     23%         |                31%|
+|2             |Pawaris      |     13%         |                13%|
 |3             |Nopphadon    |     14%         |                20%|
 |4             |Sinlapawit   |       13%         |              8%|
 |5             |Warangkhana  |      18%         |               10%|
