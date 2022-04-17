@@ -8,3 +8,4 @@
 * [WEEK 7](https://github.com/SilverSky9/DevToolNo1/wiki/WEEK-7)
 * [WEEK 8](https://github.com/SilverSky9/DevToolNo1/wiki/WEEK-8)
 * [WEEK 9](https://github.com/SilverSky9/DevToolNo1/wiki/WEEK-9)
+* * [สรุปการ build ](https://github.com/SilverSky9/DevToolNo1/wiki/WEEK-9)
