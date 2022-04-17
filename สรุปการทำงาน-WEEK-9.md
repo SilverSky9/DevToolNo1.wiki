@@ -12,12 +12,12 @@
 * ### หลังการทำ Feature
 | No.          | Name        | Line Change (%)| No. of Commit (%)|
 |:------------:|:-----------:|:----------------:|:----------------:|
-|1             |Nutchayaporn |     22%         |                30%|
-|2             |Pawaris      |     12%         |                14%|
-|3             |Nopphadon    |     14%         |                22%|
-|4             |Sinlapawit   |       13%         |              6%|
-|5             |Warangkhana  |      20%         |               11%|
-|6             | Sipang      |      20%         |               17%|
+|1             |Nutchayaporn |     22%         |                31%|
+|2             |Pawaris      |     12%         |                13%|
+|3             |Nopphadon    |     14%         |                20%|
+|4             |Sinlapawit   |       13%         |              8%|
+|5             |Warangkhana  |      18%         |               10%|
+|6             | Sipang      |      19%         |               17%|
 
 
 # Code
